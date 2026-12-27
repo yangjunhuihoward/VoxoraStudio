@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "camera-preview",
+  "description": "Allow camera preview geometry and visibility commands from the camera window.",
+  "windows": ["camera-preview"],
+  "permissions": ["allow-camera-preview"]
+}

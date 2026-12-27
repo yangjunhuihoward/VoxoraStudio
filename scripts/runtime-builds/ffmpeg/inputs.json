@@ -1,0 +1,26 @@
+{
+  "ffmpeg": "https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz",
+  "x264": "https://code.videolan.org/videolan/x264/-/commit/0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee",
+  "x264_archive": "https://codeload.github.com/mirror/x264/tar.gz/0480cb05fa188d37ae87e8f4fd8f1aea3711f7ee",
+  "lame": "https://deb.debian.org/debian/pool/main/l/lame/lame_3.100.orig.tar.gz",
+  "libvpx": "https://codeload.github.com/webmproject/libvpx/tar.gz/refs/tags/v1.17.0",
+  "w64devkit": {
+    "url": "https://github.com/skeeto/w64devkit/releases/download/v2.12.1/w64devkit-x64-2.12.1.7z.exe",
+    "sha256": "4b83a2d99084cd47a63d7845cfcf6cb21423a2b941ef59f7b17d152d82e3333a"
+  },
+  "nasm": "https://www.nasm.us/pub/nasm/releasebuilds/3.01/win64/nasm-3.01-win64.zip",
+  "gcc": {
+    "url": "https://ftp.gnu.org/gnu/gcc/gcc-16.2.0/gcc-16.2.0.tar.xz",
+    "sha256": "e6738e29597f733270731aa90600f37ffdc045079dfc27ec7e8192cc81085c3e"
+  },
+  "mingw": {
+    "url": "https://downloads.sourceforge.net/project/mingw-w64/mingw-w64/mingw-w64-release/mingw-w64-v14.0.0.tar.bz2",
+    "sha256": "6eaf921d9eb987d3820b364ea9775bc19b965ec81490b6fdd716526c28e1995c"
+  },
+  "fixes": {
+    "CVE-2026-151029": "755c82c504e32687968fb4105ee421e6e40adc87",
+    "CVE-2026-151042": "8bebb7767c5f3b7d7ff0b80979550a876c7f42b6",
+    "CVE-2026-151044": "723ffeeaae08b03ccdf247b74741b6a2f4ea3496",
+    "CVE-2026-151045": "887f4aeb04ce588bcd717e85b52f8f905878b12d"
+  }
+}

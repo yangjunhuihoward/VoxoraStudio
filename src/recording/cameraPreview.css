@@ -1,0 +1,68 @@
+html.camera-preview-page, .camera-preview-page body, .camera-preview-page #root {
+  background: transparent;
+  overflow: hidden;
+}
+
+.camera-preview-surface {
+  position: fixed;
+  inset: 0;
+  border-radius: 2.5vw;
+  overflow: hidden;
+  background: #161616;
+  font-family: "Segoe UI Variable", "Segoe UI", sans-serif;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.camera-preview-surface:active { cursor: grabbing; }
+.camera-preview-surface video { width: 100%; height: 100%; object-fit: contain; }
+
+.camera-preview-strip {
+  position: absolute;
+  left: 50%;
+  bottom: 5px;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 1px;
+  padding: 2px;
+  border-radius: 5px;
+  background: #90caf9;
+  color: #163b60;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.camera-preview-surface:hover .camera-preview-strip,
+.camera-preview-strip:has(:focus-visible) { opacity: 1; pointer-events: auto; }
+
+.camera-preview-strip button {
+  display: grid;
+  place-items: center;
+  width: clamp(12px, 16vw, 24px);
+  height: 22px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: inherit;
+  font: 600 16px/1 "Segoe UI Variable", "Segoe UI", sans-serif;
+}
+
+.camera-preview-strip button:hover { background: #ffffff70; }
+.camera-preview-strip button:focus-visible { outline: 1px solid #163b60; }
+.camera-preview-strip button[data-camera-action="move"] { cursor: grab; }
+
+.camera-preview-tooltip {
+  position: absolute;
+  inset: auto 0 calc(100% + 4px);
+  padding: 3px 4px;
+  border-radius: 4px;
+  background: #90caf9;
+  color: #163b60;
+  font: 400 11px/1.2 "Segoe UI Variable", "Segoe UI", sans-serif;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.camera-preview-strip button:hover .camera-preview-tooltip,
+.camera-preview-strip button:focus-visible .camera-preview-tooltip { visibility: visible; }

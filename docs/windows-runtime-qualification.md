@@ -1,0 +1,32 @@
+# Windows runtime qualification
+
+The application remains INTERNAL-HOLD. Operator notes and build artifacts are kept in the independent release audit. These checks do not change catalog approval, activate a runtime, or require a change to the product license.
+
+## Kokoro and eSpeak NG
+
+- The pinned model, quantized ONNX conversion and 28 voice tensors are covered by the upstream Apache-2.0 release statements. Keep the license and applicable notices, credit the upstream conversion, and document the eight lossless Mandarin format conversions. No replacement voice assets were selected.
+- The loader-referenced eSpeak NG revision `685480238072018edfc0e4f3d85e131c278c2ccf` yielded identical Windows x64 builds for its DLL and 364 data files. Its original raw en-US IPA differed on three of eight fixtures, including three differences visible to the Kokoro vocabulary. This candidate does not qualify.
+- The official release source at `4870adfa25b1a32b4361592f1be8a40337c58d6c` produced a second candidate that matched all eight raw en-US fixture outputs with its own regenerated language data. With the original ONNX Runtime, the tag build matched the PCM of seven English, Mandarin and mixed-language utterances exactly. Two clean tag builds matched the DLL and required English dictionary and phoneme data. Eleven non-English dictionaries were not byte-identical, and the corresponding-source record identifies each discrepancy.
+- The PyPI loader published on January 17, 2025 uses build-workflow assets fetched through a mutable latest link. The loader tag alone does not identify the exact historical inputs. Rebuild from traceable source instead of conveying that wheel with a substituted source reference.
+- The existing worker loads a GPL-covered DLL into Python. Preserve corresponding source including build scripts, compatibility headers, data sources and statically linked Sonic. Resolve obligations for the actual distribution boundary before conveying a combined worker. A standalone, separately obtained program with an ordinary text/phoneme interface is a candidate architecture whose scope and pronunciation still require validation.
+- ONNX Runtime 1.24.4 records ONNX 1.20.1. This is within the affected source range reported for CVE-2026-14647. ONNX Runtime 1.32.0 records ONNX 1.23.2, which includes the upstream fix. ONNX Runtime upgrade changed all seven PCM samples and three durations despite identical model tokens. Its installation remains held. The upstream ONNX fix does not apply directly to the old dependency revision. A reviewed backport or another output-compatible patched runtime is required.
+
+[Official eSpeak source](https://github.com/espeak-ng/espeak-ng/tree/4870adfa25b1a32b4361592f1be8a40337c58d6c) · [Loader publishing workflow](https://github.com/thewh1teagle/espeakng-loader/blob/e5e9200dc3fd894b7415942c2602fc31526d60fc/.github/workflows/pypi.yml) · [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html) · [ONNX Runtime 1.24.4 build inputs](https://github.com/microsoft/onnxruntime/blob/v1.24.4/cmake/deps.txt) · [ONNX Runtime 1.32.0 build inputs](https://github.com/microsoft/onnxruntime/blob/v1.32.0/cmake/deps.txt) · [ONNX security fix](https://security-tracker.debian.org/tracker/CVE-2026-14647)
+
+## Standard tools
+
+- Silero VAD uses a fixed SHA-256-checked v6.3 ONNX. The maintainer answered MIT for the same badge discrepancy on v6.2.3, and the v6.3 pinned license and release declarations remain MIT. The replacement ORT 1.32.0 candidate returned the same seven speech intervals from the earlier test input. Package notices, fresh installation and lifecycle qualification are still required.
+- DeepFilterNet's repository weights are covered by its maintainer's MIT/Apache-2.0 clarification. The v0.5.6 source lock contains advisories that require CLI feature and embedded model input review, including Tract. A workspace lock entry alone does not prove presence or reachability in the published Windows executable.
+- PySceneDetect and OpenCV use a shared worker. PySceneDetect's BSD-3-Clause notice is independent of the OpenCV Windows media plugin. Verify that plugin's actual dependencies, source and applicable security changes before releasing either worker.
+
+[Silero pinned license](https://github.com/snakers4/silero-vad/blob/63d4a2a7bfce8cd9bb39ed8fa0afcb5236d73e01/LICENSE) · [Silero maintainer clarification](https://github.com/snakers4/silero-vad/discussions/817) · [DeepFilterNet weight clarification](https://github.com/Rikorose/DeepFilterNet/commit/7b14b895fe7fc42cab72b4a4c1e49c982bd6404b) · [Tract advisory](https://github.com/advisories/GHSA-h668-6x6g-f8r5) · [OpenCV advisories](https://ubuntu.com/security/notices/USN-9799-1)
+
+## FFmpeg and FFprobe
+
+The fixed Windows x64 GPL test candidate is BtbN autobuild-2026-12-24-14-01, archive `ffmpeg-N-130659-g2e805fa820-win64-gpl.zip`, 206,364,441 bytes, SHA-256 `8ce29810a646883ab2be9e8d13a920159f1164bb5a613307720eb238297362b6`. The archive and both executables were verified. A synthetic video encoded with libx264 and FFprobe identified 50 H.264 frames. The corresponding FFmpeg source is `2e805fa820716a8576a967d7dd919cbc56bd5345` and the build-recipe revision is `a205323295fe2ab7b3b7c459c73cd5b025fdce48`. The source and recipes are the start of the corresponding-source record. The tested source is a verified descendant of the CVE-2026-151042 fix. Qualify actual static-library inputs, notices and security before approval or automatic activation.
+
+[Fixed build](https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-12-24-14-01) · [Build scripts](https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/a205323295fe2ab7b3b7c459c73cd5b025fdce48) · [FFmpeg source](https://github.com/FFmpeg/FFmpeg/tree/2e805fa820716a8576a967d7dd919cbc56bd5345) · [FFmpeg obligations](https://ffmpeg.org/legal.html)
+
+## Dual-environment candidate
+
+Kokoro-82M v1.0 with ONNX Runtime 1.32.0 and the verified eSpeak NG 1.52.0 candidate was staged independently in development and release. Each installation synthesized 36 clips from all 28 retained voices. The old-to-new duration changes ranged from -75 to +200 ms. The unchanged B2 engine exported three clips into a 25-second, 625-frame test video for each variant. The prior full-length ARP acceptance remains in evidence. PCM identity between runtime versions is not an approval criterion. The seven paired audio samples require the owner's listening approval, and the exact GPL distribution boundary must still be cleared. The active worker and the gates remain unchanged.

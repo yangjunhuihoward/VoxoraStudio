@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "designation": "INTERNAL-HOLD",
+  "components": {
+    "whisper-large-v3-turbo": {
+      "engine": "faster-whisper",
+      "revision": "0a363e9161cbc7ed1431c9597a8ceaf0c4f78fcf",
+      "category": "stt",
+      "state": "approved"
+    },
+    "whisper-small": {
+      "engine": "faster-whisper",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "category": "stt",
+      "state": "approved"
+    },
+    "chatterbox-multilingual-v3": {
+      "engine": "chatterbox-multilingual-v3",
+      "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+      "category": "tts",
+      "state": "offline"
+    },
+    "kokoro-82m": {
+      "engine": "kokoro-82m",
+      "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "category": "tts",
+      "state": "offline"
+    },
+    "deepfilternet": {
+      "engine": "deepfilternet",
+      "revision": "978576aa8400552a4ce9730838c635aa30db5e61",
+      "category": "tools",
+      "state": "offline"
+    },
+    "opencv-tracking": {
+      "engine": "opencv-tracking",
+      "revision": "252f66b90b4e94fffc0d880110e4dee5fbec9528",
+      "category": "tools",
+      "state": "offline"
+    },
+    "pyscenedetect": {
+      "engine": "pyscenedetect",
+      "revision": "0.7.4",
+      "category": "tools",
+      "state": "offline"
+    },
+    "silero-vad": {
+      "engine": "silero-vad",
+      "revision": "63d4a2a7bfce8cd9bb39ed8fa0afcb5236d73e01",
+      "category": "tools",
+      "state": "approved"
+    },
+    "openai-responses": {
+      "engine": "openai-responses",
+      "revision": null,
+      "category": "online",
+      "state": "consent"
+    }
+  },
+  "excluded": [
+    "canary-1b-v2",
+    "canary-qwen-2.5b",
+    "parakeet-tdt-0.6b-v2",
+    "sensevoice-small",
+    "whisper-medium",
+    "gpt-sovits-v2",
+    "qwen3-tts-0.6b-base",
+    "cosyvoice-3-0.5b-2512",
+    "paddleocr-pp-ocrv5",
+    "whisperx-alignment",
+    "edge-tts",
+    "granite-speech-5.0-2b",
+    "openvoice-v2",
+    "qwen3-tts-1.7b-base",
+    "voxcpm2",
+    "zonos3-mini"
+  ]
+}

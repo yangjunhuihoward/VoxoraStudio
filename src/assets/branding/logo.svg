@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="115 17.35 190 190" role="img">
+  <title>Voxora Studio symbol</title>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#205ebb"/>
+      <stop offset="1" stop-color="#1f5dba"/>
+    </linearGradient>
+    <linearGradient id="cyan-wave" gradientUnits="userSpaceOnUse" x1="124" y1="136" x2="295" y2="89">
+      <stop stop-color="#44bdf3"/>
+      <stop offset=".36" stop-color="#52e9f8"/>
+      <stop offset=".78" stop-color="#60faff"/>
+      <stop offset="1" stop-color="#49d0f4"/>
+    </linearGradient>
+    <linearGradient id="lower-wave" gradientUnits="userSpaceOnUse" x1="124" y1="153" x2="296" y2="102">
+      <stop stop-color="#40c5f6"/>
+      <stop offset=".68" stop-color="#38c5f5"/>
+      <stop offset="1" stop-color="#399fe4"/>
+    </linearGradient>
+    <path id="letter-v" d="M148.1 68.1h17c8.9 0 13.6 3.5 18.2 11.4l22.1 40.7 35.7-31.5c8-5.3 18-5.4 24.2-2.2-12.5 15.7-22 40.7-41.4 74.5-7 12.6-18.8 14.8-26.4 6.9-3.1-3.1-5.6-7.8-8.3-12.6L144 74.5c-1.8-3.2.3-6.4 4.1-6.4Z"/>
+    <path id="upper-ribbon" d="M124.5 144.4c12.6-12.8 25.9-18.6 41.2-15.6 17.2 3.2 24.3 4.1 36.4-4.9 17.8-13.3 31.8-40.9 46.9-52.1 16.8-12.5 29.8-5.2 46.7 17.8-12-10.6-22.8-15.1-32.6-11-18.1 7.3-30.6 31.1-49.7 50.8-15.7 16.1-24 16.8-43.7 10.1-17.6-6-31.1-4-45.2 4.9Z"/>
+    <path id="lower-ribbon" d="M124.6 144.5c17.2-12.3 31.7-10.9 49.2-5.1 18.3 6.2 26.7 5.6 40.1-8.1 17.6-17.9 30.7-42.8 49.1-44.8 13.1-1.5 24.7 7 32.9 21.1-10.9-9.5-18.7-11-27.3-9.8-15.9 2.2-25 17.4-42.8 39.3-13.1 16.1-24.5 24-40.6 19.4-13.8-4-20.5-15.4-37.2-17.4-7.2-.9-15.6.5-23.4 5.4Z"/>
+    <clipPath id="inside-v"><use href="#letter-v"/></clipPath>
+  </defs>
+  <rect x="120.5" y="27" width="179.3" height="170.7" rx="38" fill="url(#blue)"/>
+  <use href="#letter-v" fill="#fff"/>
+  <use href="#upper-ribbon" fill="url(#cyan-wave)"/>
+  <use href="#lower-ribbon" fill="url(#lower-wave)"/>
+  <use href="#lower-ribbon" fill="#54eaf5" opacity=".83" clip-path="url(#inside-v)"/>
+</svg>

@@ -1,0 +1,41 @@
+.lv-nav,.lv-heading,.lv-controls,.lv-save { display:flex; align-items:center; gap:8px; min-width:0 }
+.lv-nav {flex-wrap:wrap;gap:0;border-bottom:1px solid var(--section-divider)}
+.lv-nav .workflow-tabs {border:0}
+.lv-nav .workflow-tabs + .workflow-tabs {border-left:1px solid var(--section-divider);padding-left:10px;margin-left:10px}
+.lv-grid {display:grid;grid-template-columns:minmax(0,58fr) minmax(0,42fr);gap:14px;min-height:420px;height:calc(100dvh - 208px)}
+.lv-card { display:flex; flex-direction:column; padding:16px; gap:12px; min-width:0; min-height:0; overflow:auto; border:1px solid var(--colorNeutralStroke2); border-radius:10px; background:var(--colorNeutralBackground1) }
+.lv-card > * { min-width:0;max-width:100%;flex-shrink:0 }
+.lv-card audio {display:block;width:100%;height:40px}
+.lv-card .action-row,.lv-save,.lv-controls {flex-wrap:wrap}
+.lv-card>strong {font-size:1.16em}
+.lv-heading strong {margin-right:auto}
+.lv-heading>svg {flex:none}
+.lv-heading .lv-name {flex:1;min-width:0;justify-content:flex-start;font-weight:600;padding-inline:2px}
+.lv-name span {overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.lv-heading button:last-child {flex:none}
+.lv-player:fullscreen {border:0;border-radius:0;height:100vh;width:100vw}
+.lv-screen {background:#10141b;color:#e6edf8;display:grid;place-items:center;text-align:center;border-radius:6px;overflow:hidden;flex:1 1 auto;min-height:110px;grid-template:100% / 100%}
+.lv-screen video {display:block;object-fit:contain;width:100%;height:100%;min-height:0}
+.lv-caption {white-space:pre;text-align:center;line-height:1.3;height:calc(2.6em + 8px);padding:4px;display:grid;align-items:center;overflow-wrap:anywhere}
+.lv-controls {gap:5px;font-variant-numeric:tabular-nums}
+.lv-controls select {margin-left:auto;border:none;color:inherit;background:var(--colorNeutralBackground1);font:inherit}
+.lv-controls input {width:clamp(42px,5vw,86px)}
+.lv-controls input,.lv-seek {accent-color:var(--colorBrandBackground);cursor:pointer}
+.lv-controls .fui-Button {min-width:28px}
+.lv-seek {width:100%;margin:0;height:16px}
+.lv-settings {display:grid;gap:10px;max-width:min(90vw,320px)}
+.lv-settings label {display:flex;align-items:center;gap:8px;justify-content:space-between}
+.lv-settings input,.lv-settings select {min-width:0;max-width:65%}
+.lv-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.lv-pair .select-field,.lv-save .select-field {display:grid;min-width:0;gap:4px}
+.lv-save .select-field {flex:1;min-width:85px}
+.lv-save .select-field label {position:absolute;clip-path:inset(50%)}
+.lv-card .select-field [role=combobox] {min-width:0;width:100%}
+.lv-list {position:relative;flex:1 1 auto;min-height:86px;overflow:auto;border:1px solid var(--colorNeutralStroke2);border-radius:6px}
+.lv-list>div {display:flex;align-items:start;gap:12px;border-left:3px solid transparent;padding:10px;overflow-wrap:anywhere;line-height:1.5}
+.lv-list button {flex:none;white-space:nowrap;min-width:3.6em;text-align:left;background:none;border:0;color:var(--colorNeutralForeground3);font:inherit;cursor:pointer;font-variant-numeric:tabular-nums}
+.lv-list .speaking {background:var(--colorBrandBackground2);border-color:var(--colorBrandBackground)}
+.lv-list .speaking button {color:var(--colorBrandForeground1);font-weight:600}
+.lv-list textarea {flex:1;min-width:0;font:inherit;color:inherit;background:var(--colorNeutralBackground1);border:1px solid var(--colorNeutralStroke2);resize:vertical}
+@container (max-width:900px) {.lv-card {padding:10px;gap:8px}.lv-controls {gap:2px}.lv-save {gap:4px}}
+@container (max-width:720px) {.lv-grid {grid-template-columns:minmax(0,1fr);height:auto}.lv-player {height:68vh}.lv-text {height:65vh}}

@@ -1,0 +1,584 @@
+{
+  "kokoro": {
+    "model": {
+      "origin": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1",
+      "files": [
+        {
+          "name": "ATTRIBUTION-AND-CONVERSION.md",
+          "bytes": 3342,
+          "sha256": "a0283f9e6f49ebda41358598a3a3a55a1d1e059b3bc0cb8b60c992a5de1782ae",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/ATTRIBUTION-AND-CONVERSION.md"
+        },
+        {
+          "name": "jieba-MIT.txt",
+          "bytes": 1075,
+          "sha256": "18ba0984839f85853b29fadaf992f7dba8fd0ca0fbeae34de2b8735222dc7a37",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/jieba-MIT.txt"
+        },
+        {
+          "name": "LICENSE-Kokoro-Apache-2.0.txt",
+          "bytes": 10847,
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/LICENSE-Kokoro-Apache-2.0.txt"
+        },
+        {
+          "name": "model--config.json",
+          "bytes": 2351,
+          "sha256": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--config.json"
+        },
+        {
+          "name": "model--onnx--model_quantized.onnx",
+          "bytes": 92361116,
+          "sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--onnx--model_quantized.onnx"
+        },
+        {
+          "name": "model--voices--af_alloy.pt",
+          "bytes": 523425,
+          "sha256": "6d877149dd8b348fbad12e5845b7e43d975390e9f3b68a811d1d86168bef5aa3",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_alloy.pt"
+        },
+        {
+          "name": "model--voices--af_aoede.pt",
+          "bytes": 523425,
+          "sha256": "c03bd1a4c3716c2d8eaa3d50022f62d5c31cfbd6e15933a00b17fefe13841cc4",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_aoede.pt"
+        },
+        {
+          "name": "model--voices--af_bella.pt",
+          "bytes": 523425,
+          "sha256": "8cb64e02fcc8de0327a8e13817e49c76c945ecf0052ceac97d3081480e8e48d6",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_bella.pt"
+        },
+        {
+          "name": "model--voices--af_heart.pt",
+          "bytes": 523425,
+          "sha256": "0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_heart.pt"
+        },
+        {
+          "name": "model--voices--af_jessica.pt",
+          "bytes": 523435,
+          "sha256": "cdfdccb8cc975aa34ee6b89642963b0064237675de0e41a30ae64cc958dd4e87",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_jessica.pt"
+        },
+        {
+          "name": "model--voices--af_kore.pt",
+          "bytes": 523420,
+          "sha256": "8bfbc512321c3db49dff984ac675fa5ac7eaed5a96cc31104d3a9080e179d69d",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_kore.pt"
+        },
+        {
+          "name": "model--voices--af_nicole.pt",
+          "bytes": 523430,
+          "sha256": "c5561808bcf5250fe8c5f5de32caf2d94f27e57e95befdb098c5c85991d4c5da",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_nicole.pt"
+        },
+        {
+          "name": "model--voices--af_nova.pt",
+          "bytes": 523420,
+          "sha256": "e0233676ddc21908c37a1f102f6b88a59e4e5c1bd764983616eb9eda629dbcd2",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_nova.pt"
+        },
+        {
+          "name": "model--voices--af_river.pt",
+          "bytes": 523425,
+          "sha256": "e149459bd9c084416b74756b9bd3418256a8b839088abb07d463730c369dab8f",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_river.pt"
+        },
+        {
+          "name": "model--voices--af_sarah.pt",
+          "bytes": 523425,
+          "sha256": "49bd364ea3be9eb3e9685e8f9a15448c4883112a7c0ff7ab139fa4088b08cef9",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_sarah.pt"
+        },
+        {
+          "name": "model--voices--af_sky.pt",
+          "bytes": 523351,
+          "sha256": "c799548aed06e0cb0d655a85a01b48e7f10484d71663f9a3045a5b9362e8512c",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--af_sky.pt"
+        },
+        {
+          "name": "model--voices--am_adam.pt",
+          "bytes": 523420,
+          "sha256": "ced7e284aba12472891be1da3ab34db84cc05cc02b5889535796dbf2d8b0cb34",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--am_adam.pt"
+        },
+        {
+          "name": "model--voices--am_echo.pt",
+          "bytes": 523420,
+          "sha256": "8bcfdc852bc985fb45c396c561e571ffb9183930071f962f1b50df5c97b161e8",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--am_echo.pt"
+        },
+        {
+          "name": "model--voices--am_eric.pt",
+          "bytes": 523420,
+          "sha256": "ada66f0eefff34ec921b1d7474d7ac8bec00cd863c170f1c534916e9b8212aae",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--am_eric.pt"
+        },
+        {
+          "name": "model--voices--am_fenrir.pt",
+          "bytes": 523430,
+          "sha256": "98e507eca1db08230ae3b6232d59c10aec9630022d19accac4f5d12fcec3c37a",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--am_fenrir.pt"
+        },
+        {
+          "name": "model--voices--am_liam.pt",
+          "bytes": 523420,
+          "sha256": "c82550757ddb31308b97f30040dda8c2d609a9e2de6135848d0a948368138518",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--am_liam.pt"
+        },
+        {
+          "name": "model--voices--am_michael.pt",
+          "bytes": 523435,
+          "sha256": "9a443b79a4b22489a5b0ab7c651a0bcd1a30bef675c28333f06971abbd47bd37",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--am_michael.pt"
+        },
+        {
+          "name": "model--voices--am_onyx.pt",
+          "bytes": 523420,
+          "sha256": "e8452be16cd0f6da7b4579eaf7b1e4506e92524882053d86d72b96b9a7fed584",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--am_onyx.pt"
+        },
+        {
+          "name": "model--voices--am_puck.pt",
+          "bytes": 523420,
+          "sha256": "dd1d8973f4ce4b7d8ae407c77a435f485dabc052081b80ea75c4f30b84f36223",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--am_puck.pt"
+        },
+        {
+          "name": "model--voices--am_santa.pt",
+          "bytes": 523425,
+          "sha256": "7f2f7582fa2b1f160e90aafe6d0b442a685e773608b6667e545d743b073e97a7",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--am_santa.pt"
+        },
+        {
+          "name": "model--voices--zf_xiaobei.npy",
+          "bytes": 522368,
+          "sha256": "724396a699dcfcdddfe6e0401fd999aa5eb7e309920aa06d64c8777573493667",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--zf_xiaobei.npy"
+        },
+        {
+          "name": "model--voices--zf_xiaoni.npy",
+          "bytes": 522368,
+          "sha256": "b4c5631d527488e123f081a801b0df272dfd25b68f8cb3b90a773c1a03f38963",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--zf_xiaoni.npy"
+        },
+        {
+          "name": "model--voices--zf_xiaoxiao.npy",
+          "bytes": 522368,
+          "sha256": "43f2909f4b653ddad32238a11ad3abe8c895521cbdfd0e78b11987c5eed19cd4",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--zf_xiaoxiao.npy"
+        },
+        {
+          "name": "model--voices--zf_xiaoyi.npy",
+          "bytes": 522368,
+          "sha256": "ee0f61472ce41e69db3116467727eb3cba9982d92dbb03e0dfeea270c192c283",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--zf_xiaoyi.npy"
+        },
+        {
+          "name": "model--voices--zm_yunjian.npy",
+          "bytes": 522368,
+          "sha256": "69c1b319a07552044b92685a964fce9c0776bab8a39d0e8e477a557841418474",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--zm_yunjian.npy"
+        },
+        {
+          "name": "model--voices--zm_yunxi.npy",
+          "bytes": 522368,
+          "sha256": "c533d5af3009b830114aeca0542dbcce08a2592f4cdbc386040ed22f71ef6c2b",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--zm_yunxi.npy"
+        },
+        {
+          "name": "model--voices--zm_yunxia.npy",
+          "bytes": 522368,
+          "sha256": "aadbf3aec940f1921f4fa192ff942627069b9dc74954c67a9ceeb8a5583b112d",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--zm_yunxia.npy"
+        },
+        {
+          "name": "model--voices--zm_yunyang.npy",
+          "bytes": 522368,
+          "sha256": "8ec700efba83b23376b468def4f74deffe58dafc0b0a6c9d4d8a341d6374a77a",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/model--voices--zm_yunyang.npy"
+        },
+        {
+          "name": "NOTICE-Kokoro.txt",
+          "bytes": 517,
+          "sha256": "6ab2105271ab4e46417bd87ffb4ee05498e2e2b7983b1839003f782a5d09f661",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/NOTICE-Kokoro.txt"
+        },
+        {
+          "name": "ordered-set-MIT.txt",
+          "bytes": 1064,
+          "sha256": "0cf8f55f36dc1306b3fe89bf29e29a0c742f279f038d149244319e593ab16ca4",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/ordered-set-MIT.txt"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "bytes": 3370,
+          "sha256": "7ea1ef30d80740755f23ba8420d2b2ec0bab208ac4a3020aa376631fa3f6fafe",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/SHA256SUMS.txt"
+        },
+        {
+          "name": "upload-manifest.json",
+          "bytes": 20055,
+          "sha256": "06c181be6457939de96f9ab2007bedc04c17dac9cfc47858223987a370fad2ad",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-win-x64-v1/upload-manifest.json"
+        }
+      ]
+    },
+    "espeak": {
+      "origin": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2",
+      "files": [
+        {
+          "asset": "binary-source-map.json",
+          "bytes": 38415,
+          "sha256": "9e6c9fe9be50a6c7b30bf80baf53f29310fecc80b9c5f8249024a50d4797fde3",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/binary-source-map.json"
+        },
+        {
+          "asset": "BUILD.txt",
+          "bytes": 829,
+          "sha256": "24996ec7977a92c7405192d213fe586fb82981edd201b545cbc6ed48bf4950bd",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/BUILD.txt"
+        },
+        {
+          "asset": "espeak-1.52.0-corresponding-source-manifest.json",
+          "bytes": 40905,
+          "sha256": "3d3107226c3bfff21313cd05481081e0b15ed4f49060b7599c594ff6a38a2d7e",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/espeak-1.52.0-corresponding-source-manifest.json"
+        },
+        {
+          "asset": "espeak-1.52.0-ipa-v2-corresponding-source.zip",
+          "bytes": 23092747,
+          "sha256": "ad5494a462488316747a3a80419a97eda3a4b0c69439129ee4331c8efa972169",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/espeak-1.52.0-ipa-v2-corresponding-source.zip"
+        },
+        {
+          "asset": "GPL-3.0.txt",
+          "bytes": 35147,
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/GPL-3.0.txt"
+        },
+        {
+          "asset": "HELPER-BUILD.txt",
+          "bytes": 508,
+          "sha256": "c82923da6f7f2745dd1cfed3ea2520575f2cffe5ca9fbac29d12796037ef8d51",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/HELPER-BUILD.txt"
+        },
+        {
+          "asset": "kokoro-espeak-win-x64-v2.zip",
+          "bytes": 9434084,
+          "sha256": "6e3bde07cd34ae68cf0b792edfb3c776ff5c7b9068b6f4c0c6c5238e3f4166cd",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/kokoro-espeak-win-x64-v2.zip"
+        },
+        {
+          "asset": "REDISTRIBUTION.txt",
+          "bytes": 582,
+          "sha256": "52aa916de0313672f290877c655670549abd86d2c0ea288c5a5d35fd4c83ea1c",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/REDISTRIBUTION.txt"
+        },
+        {
+          "asset": "SHA256SUMS.txt",
+          "bytes": 917,
+          "sha256": "0a89a82b12f7c46e7961b07748b7790be8a79c2e3bed4f579bcafe542185452b",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/SHA256SUMS.txt"
+        },
+        {
+          "asset": "Sonic-Apache-2.0.txt",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/Sonic-Apache-2.0.txt"
+        },
+        {
+          "asset": "upload-manifest.json",
+          "bytes": 3940,
+          "sha256": "b5de5873104a4f3ddea38310359742ecc053f42f8c8ebf7a5b224dbfc668adfa",
+          "download_url": "https://github.com/yangjunhuihoward/voxora-model-assets/releases/download/kokoro-espeak-win-x64-v2/upload-manifest.json"
+        }
+      ]
+    },
+    "upstream_dependencies": {
+      "addict": {
+        "version": "2.4.0",
+        "publisher": "https://pypi.org/project/addict/2.4.0/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/6a/00/b08f23b7d7e1e14ce01419a467b583edbb93c6cdb8654e54a9cc579cd61f/addict-2.4.0-py3-none-any.whl",
+          3832,
+          "249bb56bbfd3cdc2a004ea0ff4c2b6ddc84d53bc2194761636eb314d5cfa5dfc"
+        ]
+      },
+      "cn2an": {
+        "version": "0.5.22",
+        "publisher": "https://pypi.org/project/cn2an/0.5.22/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/1c/3d/3e04a822b8615904269f7126d8b019ae5c3b5c3c78397ec8bab056b02099/cn2an-0.5.22-py3-none-any.whl",
+          224956,
+          "cba4c8f305b43da01f50696047cca3116c727424ac62338da6a3426e01454f3e"
+        ]
+      },
+      "flatbuffers": {
+        "version": "26.12.11",
+        "publisher": "https://pypi.org/project/flatbuffers/26.12.11/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/e6/7f/bcc7654037a71c703a330be75a85a76b0b548c8d0edbfe092a662d268724/flatbuffers-26.12.11-py3-none-any.whl",
+          30962,
+          "d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3"
+        ]
+      },
+      "jieba": {
+        "version": "0.42.1",
+        "publisher": "https://pypi.org/project/jieba/0.42.1/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/c6/cb/18eeb235f833b726522d7ebed54f2278ce28ba9438e3135ab0278d9792a2/jieba-0.42.1.tar.gz",
+          19214172,
+          "055ca12f62674fafed09427f176506079bc135638a14e23e25be909131928db2"
+        ]
+      },
+      "misaki": {
+        "version": "0.9.4",
+        "publisher": "https://pypi.org/project/misaki/0.9.4/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/82/ec/0ee4110ddb54278b8f21c40a140370ae8f687036c4edf578316602697c56/misaki-0.9.4-py3-none-any.whl",
+          3617774,
+          "90e2eeb169786c014c429e5058d2ea6bcd02d651f2a24450ba6c9ffc0f8da15a"
+        ]
+      },
+      "numpy": {
+        "version": "2.2.6",
+        "publisher": "https://pypi.org/project/numpy/2.2.6/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/36/fa/8c9210162ca1b88529ab76b41ba02d433fd54fecaf6feb70ef9f124683f1/numpy-2.2.6-cp312-cp312-win_amd64.whl",
+          12614190,
+          "c1f9540be57940698ed329904db803cf7a402f3fc200bfe599334c9bd84a40b2"
+        ]
+      },
+      "onnxruntime": {
+        "version": "1.32.0",
+        "publisher": "https://pypi.org/project/onnxruntime/1.32.0/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/a9/3e/27039badc39a1b01628b6b40b1ff1bf4a886e6dfb2f311c483606b7c86f7/onnxruntime-1.32.0-cp312-cp312-win_amd64.whl",
+          16698767,
+          "efe7456952c243a05a53d5b8732953625144642c2f3989094277f6217f0c0c40"
+        ]
+      },
+      "ordered-set": {
+        "version": "4.1.0",
+        "publisher": "https://pypi.org/project/ordered-set/4.1.0/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/33/55/af02708f230eb77084a299d7b08175cff006dea4f2721074b92cdb0296c0/ordered_set-4.1.0-py3-none-any.whl",
+          7634,
+          "046e1132c71fcf3330438a539928932caf51ddbc582496833e23de611de14562"
+        ]
+      },
+      "packaging": {
+        "version": "26.4",
+        "publisher": "https://pypi.org/project/packaging/26.4/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+          140049,
+          "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+        ]
+      },
+      "proces": {
+        "version": "0.1.7",
+        "publisher": "https://pypi.org/project/proces/0.1.7/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/6f/88/06cc0c7d890ed8d7e16ef0e56880dea516a21643fb1f3a69a50f4cc6f716/proces-0.1.7-py3-none-any.whl",
+          137718,
+          "308325bbc96877263f06e57e5e9c760c4b42cc722887ad60be6b18fc37d68762"
+        ]
+      },
+      "protobuf": {
+        "version": "7.37.1",
+        "publisher": "https://pypi.org/project/protobuf/7.37.1/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/42/58/ad17a11e101083565f338e9d21aa31bff4a10a81cbfec25f3dc6153bee11/protobuf-7.37.1-cp310-abi3-win_amd64.whl",
+          473735,
+          "95e9203bdda228df098d4edee78602d00d31939189cddebd488e2c3990834cc8"
+        ]
+      },
+      "pypinyin": {
+        "version": "0.56.0",
+        "publisher": "https://pypi.org/project/pypinyin/0.56.0/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/56/b3/22faa9366922669d356cb01edf1daae4d7bc8cdbe9738c4e3c8d6eb6bc03/pypinyin-0.56.0-py2.py3-none-any.whl",
+          855311,
+          "6b7d286e06e362ad8a099112e0b53ab0159fb9e6239940f50b27b2873eba24fa"
+        ]
+      },
+      "pypinyin-dict": {
+        "version": "0.9.0",
+        "publisher": "https://pypi.org/project/pypinyin-dict/0.9.0/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/41/8f/add772a61256a9ac91d95bf5ec3dffc1de97c8e5da53d40655044b2e1509/pypinyin_dict-0.9.0-py2.py3-none-any.whl",
+          9506709,
+          "10cfbe40af87d704b867533177be8cd72837da9e224755dd275798e88097067a"
+        ]
+      },
+      "regex": {
+        "version": "2026.12.23",
+        "publisher": "https://pypi.org/project/regex/2026.12.23/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/15/ee/4efa8264ef25ce7d51d31ec8c5f116b7851ccc111d2d80ec7323a88072f8/regex-2026.12.23-cp312-cp312-win_amd64.whl",
+          286207,
+          "e9ec1bc6e7321f303a6230d53cf82cc384addd89f23ddcba55833a58c52dadc6"
+        ]
+      },
+      "ordered-set-notice": {
+        "version": "4.1.0",
+        "publisher": "https://pypi.org/project/ordered-set/4.1.0/",
+        "archive": [
+          "https://files.pythonhosted.org/packages/4c/ca/bfac8bc689799bcca4157e0e0ced07e70ce125193fc2e166d2e685b7e2fe/ordered-set-4.1.0.tar.gz",
+          12826,
+          "694a8e44c87657c59292ede72891eb91d34131f6531463aab3009191c77364a8"
+        ]
+      },
+      "cpython": {
+        "version": "3.12.16+20261215",
+        "publisher": "https://github.com/astral-sh/python-build-standalone/releases/tag/20261215",
+        "archive": [
+          "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+          22404750,
+          "51ce1061f62891598a63d3adefd55d4e6381ac82f2d2dbc7fe352511789831da"
+        ]
+      },
+      "jieba-notice": {
+        "version": "0.42.1",
+        "publisher": "https://raw.githubusercontent.com/fxsjy/jieba/1e20c89b66f56c9301b0feed211733ffaa1bd72a/LICENSE",
+        "archive": [
+          "https://raw.githubusercontent.com/fxsjy/jieba/1e20c89b66f56c9301b0feed211733ffaa1bd72a/LICENSE",
+          1075,
+          "18ba0984839f85853b29fadaf992f7dba8fd0ca0fbeae34de2b8735222dc7a37"
+        ]
+      }
+    }
+  },
+  "local_kits": {
+    "chatterbox": {
+      "delivery": "reviewed local kit",
+      "files": [
+        {
+          "name": "chatterbox-correspondence-and-notices.zip",
+          "bytes": 59210989,
+          "sha256": "c930a99949ff202d6885ddfad178dfa0766de54bc41edc7fed3c1132b1d9eea8"
+        },
+        {
+          "name": "chatterbox-runtime-overlay.zip",
+          "bytes": 239510340,
+          "sha256": "f9ea8ffe460829e8940e7a858eb1d90e0102fe5f1ab3a6e510c72af1a4c99487"
+        },
+        {
+          "name": "model.json",
+          "bytes": 139,
+          "sha256": "25290c645feafae23cf4783661c9e52f12e60da261befb62c74dcd0929c8ea73"
+        }
+      ],
+      "publisher_route": "existing pinned Resemble AI and PyPI downloads; corresponding-source kit separately supplied"
+    },
+    "deepfilternet": {
+      "delivery": "reviewed local kit",
+      "files": [
+        {
+          "name": "deep-filter.exe",
+          "bytes": 28612096,
+          "sha256": "1b3d792f280cdbad48241b285f8cd7ad2f0f2b265efad551c0ca95db284ddf72"
+        },
+        {
+          "name": "model.json",
+          "bytes": 112,
+          "sha256": "f6b3c8e2579464a4cef1515e171efdcd76f136c210fd2f30994b7b997edaedf6"
+        },
+        {
+          "name": "NOTICE-DeepFilterNet3.zip",
+          "bytes": 561528,
+          "sha256": "4a1c17e0696a14c04e2eff7776f3ca99b19766eba019c5fa80386a75383cb7db"
+        }
+      ]
+    },
+    "vision": {
+      "delivery": "reviewed local kit",
+      "files": [
+        {
+          "name": "vision-correspondence.zip",
+          "bytes": 98443973,
+          "sha256": "7346c4ea568ab94fa033499facfdd025229206d84bffc08828795c147656ceaa"
+        },
+        {
+          "name": "vision-win-x64.zip",
+          "bytes": 29721497,
+          "sha256": "e4b5584e7a4d023e73c3c4aeac35fcb72c358949f31d21b80ed453baf677cedd"
+        }
+      ],
+      "import_directories": {
+        "vision-delivery-opencv-tracking-v1": [
+          {
+            "name": "model.json",
+            "bytes": 124,
+            "sha256": "195ef8fb46cdc345e705bf782ead22920f6cacc0478b26259ab3c4779255e92e"
+          },
+          {
+            "name": "vision-correspondence.zip",
+            "bytes": 98443973,
+            "sha256": "7346c4ea568ab94fa033499facfdd025229206d84bffc08828795c147656ceaa"
+          },
+          {
+            "name": "vision-win-x64.zip",
+            "bytes": 29721497,
+            "sha256": "e4b5584e7a4d023e73c3c4aeac35fcb72c358949f31d21b80ed453baf677cedd"
+          }
+        ],
+        "vision-delivery-pyscenedetect-v1": [
+          {
+            "name": "model.json",
+            "bytes": 87,
+            "sha256": "f1bef942c1a2e875de323e8d3422cef7c09b0273016067206054d20e80a6ec13"
+          },
+          {
+            "name": "vision-correspondence.zip",
+            "bytes": 98443973,
+            "sha256": "7346c4ea568ab94fa033499facfdd025229206d84bffc08828795c147656ceaa"
+          },
+          {
+            "name": "vision-win-x64.zip",
+            "bytes": 29721497,
+            "sha256": "e4b5584e7a4d023e73c3c4aeac35fcb72c358949f31d21b80ed453baf677cedd"
+          }
+        ]
+      },
+      "native_binding": {
+        "path": "Lib/site-packages/cv2/python-3.12/cv2.cp312-win_amd64.pyd",
+        "bytes": 34866176,
+        "sha256": "b8fd13d7764dab2894f1557e2bc4e419fd87606f1d0ea8eed4a9bd230e2bffa6"
+      },
+      "installed_tree_sha256": "1e96b13c6b3961c234c1c430344d408d262be9ffa8b8d2e56ac50e4eb9027b47"
+    },
+    "ffmpeg-ffprobe": {
+      "delivery": "reviewed local kit",
+      "files": [
+        {
+          "name": "FFmpeg-FFprobe-137076-Windows-x64-INTERNAL-HOLD.zip",
+          "bytes": 178641136,
+          "sha256": "281ba326ea628d54247c01e188bbc1cea28ba0cb89e021fd5ee63cfa814edb32"
+        },
+        {
+          "name": "model.json",
+          "bytes": 93,
+          "sha256": "3281f26b3880ff37fda235ebfeb56f9442e115a0284e64f9a7e41e98dd683a95"
+        }
+      ],
+      "binary_members": [
+        {
+          "path": "bin/ffmpeg.exe",
+          "bytes": 37272576,
+          "sha256": "219e5333b6523ff45d3a4dbb1350a82e20ccaeec4568964958e1445899787fdc"
+        },
+        {
+          "path": "bin/ffprobe.exe",
+          "bytes": 37054976,
+          "sha256": "2b63cfdc40073df256f6ec94576eabd314c47950ebd6050b66276a3e4fc2cecc"
+        }
+      ]
+    }
+  }
+}

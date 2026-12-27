@@ -1,0 +1,8 @@
+{
+  "bundle": {
+    "resources": {
+      "icons/LICENSE-FluentUI-MIT.txt": "icons/LICENSE-FluentUI-MIT.txt",
+      "../backend/dist/voxora-core/": "backend-core/"
+    }
+  }
+}

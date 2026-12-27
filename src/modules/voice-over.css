@@ -1,0 +1,58 @@
+.vo .lv-grid {height:calc(100dvh - 186px);min-height:430px;gap:18px}
+.vo .lv-card {border-radius:15px;border-color:var(--colorNeutralStroke2);padding:clamp(10px,1.5vw,22px)}
+.vo .lv-player {gap:8px}
+.vo .lv-screen {border-radius:1px}
+.vo .lv-heading {font-size:1.22em}
+.vo .lv-heading .lv-name {font-size:inherit}
+.vo .lv-controls {gap:4px}
+.vo .lv-controls span {font-size:1.07em}
+.vo .lv-controls select {margin:0}
+.vo .vo-prompt {display:flex;flex-direction:column;align-items:center;justify-content:center;box-sizing:border-box;
+ height:calc(2.7em + 8px);line-height:1.35;padding:4px 10px;text-align:center;white-space:nowrap}
+.vo .vo-prompt span {display:block;flex:none}
+
+.vo .vo-right{container:vo-editor / inline-size;display:flex;flex-direction:column;gap:clamp(10px,2.5vh,24px);min-width:0}
+.vo .vo-right header,.vo .vo-right strong{display:flex;align-items:center;justify-content:space-between;gap:clamp(4px,1.5cqw,9px);white-space:nowrap}
+.vo .vo-right strong{font-size:clamp(14px,3.6cqw,1.35em);margin-inline-end:auto}
+.vo .vo-right strong svg{color:var(--colorBrandForeground1);background:var(--colorBrandBackground2);padding:6px;box-sizing:content-box;border-radius:9px}
+.vo .vo-right header button{color:var(--colorBrandForeground1);height:39px;flex:none;white-space:nowrap;padding-inline:clamp(5px,1.8cqw,12px);font-size:clamp(12px,2.8cqw,14px)}
+@container vo-editor (max-width:450px){
+ .vo .vo-right header{gap:4px}
+ .vo .vo-right header button{height:33px;padding-inline:4px}
+ .vo .vo-right strong{gap:4px;font-size:14px}
+ .vo .vo-right strong svg{width:18px;height:18px;padding:3px}
+}
+@container vo-editor (max-width:359px){
+ .vo .vo-right header:has(>button~button){flex-wrap:wrap;justify-content:flex-start}
+ .vo .vo-right header:has(>button~button) strong{flex-basis:100%;justify-content:flex-start;font-size:16px}
+}
+.vo .vo-right textarea,.vo .vo-right select{border:1px solid var(--colorNeutralStroke1);border-radius:9px;background:var(--colorNeutralBackground1);color:inherit;width:100%;box-sizing:border-box;font:inherit}
+.vo .vo-right textarea{flex:1;min-height:75px;padding:16px;resize:none;font-size:1.13em;line-height:1.55;scrollbar-width:thin;background:var(--colorNeutralBackground2)}
+.vo .vo-right .vo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.vo .vo-right label{font-weight:600;min-width:0}
+.vo .vo-right select{display:block;margin-top:7px;padding:0 10px;height:42px;font-size:1.09em;font-weight:400}
+.vo .vo-right footer{border-top:1px solid var(--colorNeutralStroke2);padding-top:clamp(10px,2.5vh,22px)}
+.vo .vo-right footer button{min-height:45px;font-size:1.06em;font-weight:600;border-radius:9px}
+.vo .vo-right small{overflow-wrap:anywhere}
+.vo .vo-right [role=alert]{color:var(--colorPaletteRedForeground1)}
+@container(max-width:850px){.vo .lv-grid{height:auto}.vo .vo-right{min-height:450px}}
+@media(max-height:710px){.vo .lv-grid{height:calc(100dvh - 166px)}.vo .vo-right{gap:8px}}
+
+.vo .lv-player {container-type:inline-size}
+.vo .lv-heading {display:grid;grid-template-columns:auto minmax(0,1fr) auto clamp(118px,21cqw,165px)}
+.vo .lv-heading .lv-name {overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.vo .lv-heading>button:last-child {white-space:nowrap;min-width:0;padding-inline:3px}
+.vo .vo-versions {display:flex;background:var(--colorNeutralBackground3);border-radius:8px;font-size:clamp(12px,2.3cqw,17px)}
+.vo .vo-versions button {font:inherit;font-weight:600;background:transparent;color:inherit;border:0;border-radius:8px;padding:9px 1.1em;white-space:nowrap;cursor:pointer}
+.vo .vo-versions button[aria-pressed=true] {background:var(--colorBrandBackground);color:var(--colorNeutralForegroundOnBrand)}
+.vo .vo-versions button:disabled {color:var(--colorNeutralForegroundDisabled);cursor:default}
+@container (max-width:570px){
+ .vo .lv-heading {gap:3px;font-size:13px;grid-template-columns:auto minmax(0,1fr) auto 112px}
+ .vo .lv-heading>button:last-child {font-size:12px}
+ .vo .vo-versions button {padding-inline:5px}
+}
+@container (max-width:410px){
+ .vo .lv-heading {grid-template-columns:minmax(0,1fr) auto 82px}
+ .vo .lv-heading>svg,.vo .lv-heading>button:last-child svg {display:none}
+ .vo .vo-versions {font-size:10px}
+}

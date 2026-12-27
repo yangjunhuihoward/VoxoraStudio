@@ -1,0 +1,647 @@
+ecosystem,name,version,license,scope,assessment,evidence,proof
+python,CPython,3.12.16,PSF-2.0 and included notices,runtime,obligations,https://docs.python.org/3/license.html,3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf
+npm,@babel/runtime,7.29.17,MIT,frontend,obligations,https://www.npmjs.com/package/@babel/runtime/v/7.29.17,d632ae74542fbc9e2e076ba3d5804a9c639709f19de9b74d0c8620e2a359083c
+npm,@emotion/hash,0.9.2,MIT,frontend,obligations,https://www.npmjs.com/package/@emotion/hash/v/0.9.2,2b7224c4542913d5637b2788068f5595bdb42e67e805438883c9ed0b7117c2bb
+npm,@esbuild/aix-ppc64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/aix-ppc64/v/0.25.12,425e466b5b48e241ab32cfd4032d8f0225d5609abfae891aee79f0b9e833245a
+npm,@esbuild/android-arm,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/android-arm/v/0.25.12,bf15fa389b5c66753751f16e29b208559ab665656da2887e1ad94366dd1542c2
+npm,@esbuild/android-arm64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/android-arm64/v/0.25.12,476dca7e2616b8e01f25e4e8e7e803de4ef092e427aed6e12356c0085a5aefe5
+npm,@esbuild/android-x64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/android-x64/v/0.25.12,9428f81ad0e4375071212901db2714c0968e63c284f249c33787c378f04da4ba
+npm,@esbuild/darwin-arm64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/darwin-arm64/v/0.25.12,d2892c9fb6513d8c36969f0b800acd47b993cc2d3dc30358837bbef3fb9e8dab
+npm,@esbuild/darwin-x64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/darwin-x64/v/0.25.12,c8c781af60dcc1f9e212c49ef6f2467173312d92face7c37569a9335711773e6
+npm,@esbuild/freebsd-arm64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/freebsd-arm64/v/0.25.12,1bf067b3b9728c1ff5ebe6ff49114e93b0e1fb370cf30d45f62640a5cdafc4b0
+npm,@esbuild/freebsd-x64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/freebsd-x64/v/0.25.12,017be07c370f6a72a8949e24df2af54a82afcd524692dfcaf010eda764a2422e
+npm,@esbuild/linux-arm,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/linux-arm/v/0.25.12,93b182241993a5af470d3ec4ffa683926579c8fc59c63d2380e8e827eca6ddec
+npm,@esbuild/linux-arm64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/linux-arm64/v/0.25.12,804ecfa628c96b7aa71891028ef69b6b269804985700769728f66ce06e3892d1
+npm,@esbuild/linux-ia32,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/linux-ia32/v/0.25.12,352e2d0ec44ea84fec654984a21e35a4c6c94500760720b5b67022d3d04a9671
+npm,@esbuild/linux-loong64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/linux-loong64/v/0.25.12,0c5fe2df0d2ac470390a5953f6ebe9125991ae201380114a340a732c1b8a5745
+npm,@esbuild/linux-mips64el,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/linux-mips64el/v/0.25.12,57b83c6ed3a6fe5f935673183eb50e425506362d6b7aad15d71c7a94d53be1eb
+npm,@esbuild/linux-ppc64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/linux-ppc64/v/0.25.12,009aa8c796273f88ddd7b0c01787f0cf541593f1e652a789a6424c8a5934eaaf
+npm,@esbuild/linux-riscv64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/linux-riscv64/v/0.25.12,5049958bf81ea1caff51578ddf1ba8a685312ec46ae921844db96bcc2f6b75ff
+npm,@esbuild/linux-s390x,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/linux-s390x/v/0.25.12,3de5ad92c3990e2e387f70d0e05df7412ef3edd8988f0508ee011ac5f62c9a4a
+npm,@esbuild/linux-x64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/linux-x64/v/0.25.12,fbe354283efc0fe2ff022119e42a3d5dba299676426dcae05f1d0fcced689860
+npm,@esbuild/netbsd-arm64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/netbsd-arm64/v/0.25.12,8f1fb3021c2147f226123629d4cd13cf6ed7022d463e477a756c1717cc69a41e
+npm,@esbuild/netbsd-x64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/netbsd-x64/v/0.25.12,3ac93219c455645a5f8fbc50f4ff57b1b3ddf1cdad4f848213f8b42300281d1b
+npm,@esbuild/openbsd-arm64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/openbsd-arm64/v/0.25.12,0c15df01437390e7ac6fb81955bc984af27515872e253ccadd862025322ce73a
+npm,@esbuild/openbsd-x64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/openbsd-x64/v/0.25.12,c6cc19537231e964f1e0cb510da88f7bc018ea6c498f211e50db8b053575d739
+npm,@esbuild/openharmony-arm64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/openharmony-arm64/v/0.25.12,95a249ea21534e09076b446effd19d18ebf0f81c2723eca46b91b1d89032a6dc
+npm,@esbuild/sunos-x64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/sunos-x64/v/0.25.12,061758b849680147e99f80e653aab6d4a7ca1a22990cb6f19c04f2d11a30a617
+npm,@esbuild/win32-arm64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/win32-arm64/v/0.25.12,7c3ec7db833caaedfd551304dfa6f630dff419a7635227820f66adca0bb76e3f
+npm,@esbuild/win32-ia32,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/win32-ia32/v/0.25.12,6cfd4d585d51aaac8f97669e854ddd855878f9c4c469efe766e7b10a0fddc1ab
+npm,@esbuild/win32-x64,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/@esbuild/win32-x64/v/0.25.12,3ba71b8b58f3066452df74b6a6c6a69286b57f624d032e374dee9dcd828c81e5
+npm,@floating-ui/core,1.8.0,MIT,frontend,obligations,https://www.npmjs.com/package/@floating-ui/core/v/1.8.0,a86ccc196683c2a76690b2180c10a56b47c17dc0d8d5b9ec255f66e931a898bc
+npm,@floating-ui/devtools,0.2.3,MIT,frontend,obligations,https://www.npmjs.com/package/@floating-ui/devtools/v/0.2.3,77d2c2f0c9a116614a5d391a1d1695082f918ceff81cb8fbed06b50676cdf66f
+npm,@floating-ui/dom,1.8.0,MIT,frontend,obligations,https://www.npmjs.com/package/@floating-ui/dom/v/1.8.0,42ab5f95bf18c6e85cacaf4c28ba3db5d4d7c686bc5d70644cc9083b3941770b
+npm,@floating-ui/utils,0.2.12,MIT,frontend,obligations,https://www.npmjs.com/package/@floating-ui/utils/v/0.2.12,b6643cb47ae3c91f81e8ddefdcbdb0ea740e6b960c50efa5bb1904e3c315fae5
+npm,@fluentui/keyboard-keys,9.0.10,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/keyboard-keys/v/9.0.10,4c9a4b47612282f782933fac1b5cf06fd88aae53161cd9abbeca27c0fb17177a
+npm,@fluentui/priority-overflow,9.4.4,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/priority-overflow/v/9.4.4,26e1cbed0f6c877df988d23bef0380ce046bf60dd8cea425c170a53be3f1ebcb
+npm,@fluentui/react-accordion,9.12.6,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-accordion/v/9.12.6,fdcf75be2d03bd3c4dc95faf22bf2e5aa53a2a0dc22f584bb0e7a42e11af4d2f
+npm,@fluentui/react-alert,9.0.2-beta.1,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-alert/v/9.0.2-beta.1,a4c359210e00f00d6f0d95d25dcee176a440264f1d6faf3741697e2fdf004837
+npm,@fluentui/react-aria,9.17.17,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-aria/v/9.17.17,017b390dbe6e1df9a9bb4d50f04e263ecf64c3e5382d7f1a18578be5c0c521f0
+npm,@fluentui/react-avatar,9.11.11,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-avatar/v/9.11.11,b7fc4e60dff1ae749806d67427978d461c59525308098ced47df1b3f773a9cce
+npm,@fluentui/react-badge,9.5.9,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-badge/v/9.5.9,ee8f1c273fc9d552ee9e9d0af0cc3af7e4fb3aabbe4d4156b2ac273c8b17a071
+npm,@fluentui/react-breadcrumb,9.4.9,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-breadcrumb/v/9.4.9,196504beaab4485632b09ca9f2658a66fb7581177391d8e85ca24a1e86bec82f
+npm,@fluentui/react-button,9.11.4,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-button/v/9.11.4,d0bf295ed166b72dfa6923ad5d8acac1db54939f6e4ad22100860296428b4c5f
+npm,@fluentui/react-card,9.7.5,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-card/v/9.7.5,99b87f1cf440e68d339ed31546d8d19fa2b302e6198e29bef2e2892717fa7998
+npm,@fluentui/react-carousel,9.9.17,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-carousel/v/9.9.17,cfdc27a9783d2f9bfeafafbe88448418a1635bc7f265b97e87cf218a3162b9a9
+npm,@fluentui/react-checkbox,9.6.7,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-checkbox/v/9.6.7,e5acbc64278036abee6825de7839a6bdb0b6fc9c94f7d8015f8bebaa2e2a9a81
+npm,@fluentui/react-color-picker,9.3.4,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-color-picker/v/9.3.4,a27d258cd55dcbd207b53d81acb426fda89af80bd0c79c1f0f9afebfbd9ead76
+npm,@fluentui/react-combobox,9.17.10,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-combobox/v/9.17.10,70a9d2430c3e5ae96222fb06f37805a3bfb8ef01a090f2dcad43d9334e4bcf5f
+npm,@fluentui/react-components,9.75.3,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-components/v/9.75.3,bc1be5ed81027b207ec7832e6909d6b64fe3102f29661c2ce07ec3271e1c04d4
+npm,@fluentui/react-context-selector,9.2.22,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-context-selector/v/9.2.22,6f2eb4c23c7face3978367f74f9bc4c81f1d41ac323f9979b7f803bf47cd703d
+npm,@fluentui/react-dialog,9.18.7,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-dialog/v/9.18.7,80d1d8fffc943f7c09126975f04457c779fec248fa8c2e377be0572d3ec8a831
+npm,@fluentui/react-divider,9.7.7,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-divider/v/9.7.7,24731abf02f785b2d846038e2a9b7f1c748606e50e8494ae5ec03f95f9873552
+npm,@fluentui/react-drawer,9.13.6,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-drawer/v/9.13.6,293061a1c2f55207168c03bca3059809e7c0743a9f9a0d4e2ca5e58d3af6c425
+npm,@fluentui/react-field,9.5.7,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-field/v/9.5.7,7782831759f73e28c5251a4efba29164573db5a5dea9c264fce370d98fe880e0
+npm,@fluentui/react-icons,2.0.347,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-icons/v/2.0.347,2d3445e322dc3f9fcbcda4ef4f09b0ed82612601cab775fd69e4990d7ae8a97c
+npm,@fluentui/react-image,9.4.7,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-image/v/9.4.7,b6a7c9c956ec584066bd2cf77b4037cbfd5994d047a9b611e611f1befc6dbe29
+npm,@fluentui/react-infobutton,9.0.1-beta.1,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-infobutton/v/9.0.1-beta.1,ca89e7522f099cfdb4a5c7b193588bc39beecb08ab5f6bd275bc3620e04e3b5c
+npm,@fluentui/react-infolabel,9.4.29,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-infolabel/v/9.4.29,0773c87ddcedafe7e8dcd0b4f4a45e08d6ee881878bfe4eb23f6d1cd2b0a3280
+npm,@fluentui/react-input,9.8.10,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-input/v/9.8.10,d484c208a18921be1a6ce1d070c04c4097289a25b0b58473b82cc1dcb4a6e9c7
+npm,@fluentui/react-jsx-runtime,9.4.8,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-jsx-runtime/v/9.4.8,3aa9586c3c657b3141a08c3c1186a49437e70b0804dc4d51da85cf412bed5928
+npm,@fluentui/react-label,9.4.7,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-label/v/9.4.7,0f4515889f4457dce28f86bbf0691c7f2644b9b7c7029ecc706a10d43082ab90
+npm,@fluentui/react-link,9.8.7,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-link/v/9.8.7,7ceff4360ba98441093956816c1f922addc7b249672011e21d5302381fcb6b89
+npm,@fluentui/react-list,9.7.1,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-list/v/9.7.1,418dabe58fa6d914b3438d93a337c29afb9b4b2a4f6a3e772f0d3b9f7b9593fe
+npm,@fluentui/react-menu,9.25.10,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-menu/v/9.25.10,82c81645f4a0c4ac8e5a574a3f5f4dff1f25a285400f3e2b7badf9b63d222f0c
+npm,@fluentui/react-message-bar,9.7.10,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-message-bar/v/9.7.10,9d8546c2a04140e789d490370f0b6fa42d721a14bd41b37545e27ccf6949878f
+npm,@fluentui/react-motion,9.16.6,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-motion/v/9.16.6,e1c35322319aecf8ecb4c22f70cc1a174666873f8435897f1c61c6d08c06626f
+npm,@fluentui/react-motion-components-preview,0.15.11,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-motion-components-preview/v/0.15.11,952b93d5e26e2f819b7a10133d1c5d4874a9ba0c34a7a8574e783caa7ecfa355
+npm,@fluentui/react-nav,9.4.11,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-nav/v/9.4.11,bc46b6a340f7111fbaaf7cf5c98e13f8c3613a6cdbb9332416abe465e0507b41
+npm,@fluentui/react-overflow,9.9.6,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-overflow/v/9.9.6,a70436bcd6b263097d3a1c0d565bd2dca1fd4fc0274458eba21fcebce19319ac
+npm,@fluentui/react-persona,9.7.13,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-persona/v/9.7.13,a4fa37d3b56101b72e09d988bc19be6360b76ff9c5a0532523228594f2bb3728
+npm,@fluentui/react-popover,9.14.11,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-popover/v/9.14.11,68bd5b33938c56c1915e6d5dab8ccfdf309728079913bd0bf134c582e7fee570
+npm,@fluentui/react-portal,9.8.18,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-portal/v/9.8.18,d8ff0545b7fed63b51612b02e5f04cc2d412c26023698dfd7aa8a3d29222ffbc
+npm,@fluentui/react-positioning,9.23.5,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-positioning/v/9.23.5,e9fe59b05ca317456d2e97429c1036370c81df00d48381a1c05ef56556e0ed04
+npm,@fluentui/react-progress,9.5.8,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-progress/v/9.5.8,cb36e329f50f6195bc92d2475def8ae458847d8a8fc7bb6ebc7d55a08f3be1e9
+npm,@fluentui/react-provider,9.22.24,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-provider/v/9.22.24,83266d722e8ba86b1fe24fffa8455da2d54d93629c24f46cc8ea9115b413c401
+npm,@fluentui/react-radio,9.6.8,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-radio/v/9.6.8,0589ebb5f43b2ebb108cc94cc9e8a428dbb258c8d90776114912c50adc7d71aa
+npm,@fluentui/react-rating,9.4.9,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-rating/v/9.4.9,3b3548b5d67c6e782909e48bded4ba32c38b7cbf86ff1c55b58e2fa0b6284917
+npm,@fluentui/react-search,9.4.10,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-search/v/9.4.10,792696511360b7c0ce17800804a088df3587cc67a20947f4341f65c6d15e74c8
+npm,@fluentui/react-select,9.5.9,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-select/v/9.5.9,2c70fcde3160f48dd47bbfac4ac2e22f6946c610505c7a808c6c41bc1010b894
+npm,@fluentui/react-shared-contexts,9.26.5,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-shared-contexts/v/9.26.5,09d674c46ee340fb5ee429442fe525bb6cf59b55896474acda72fae0217e9112
+npm,@fluentui/react-skeleton,9.7.8,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-skeleton/v/9.7.8,656fff4109c657b762d745c0b31ce912ffba6753197a17ffd84753ddf539f1f7
+npm,@fluentui/react-slider,9.6.9,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-slider/v/9.6.9,a321bf70467b444a61c7fa1473e1529166651a16bf0c8c5cc72a0a5410437db0
+npm,@fluentui/react-spinbutton,9.6.9,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-spinbutton/v/9.6.9,6fe543ff618a72539ccb46c832b3ed3b7c5722355ddf8f6aca833f83e0dedcb8
+npm,@fluentui/react-spinner,9.8.8,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-spinner/v/9.8.8,5b36f26d34511f82b5f8fd7ead852c406f1f08516f643029e81cf64ad162d1c4
+npm,@fluentui/react-swatch-picker,9.6.4,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-swatch-picker/v/9.6.4,d456e55c5a0f75f5755ab4fcd8cf46987c8dd24de6af7cee54eebb657ce2df06
+npm,@fluentui/react-switch,9.7.8,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-switch/v/9.7.8,e3401e4c9a79713fd2e96e1d62bcd0fd7e6ae47073c4e83feb4ec82905b5373d
+npm,@fluentui/react-table,9.20.0,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-table/v/9.20.0,de54437606d9a1eff33c7c54c9b2a553db5d1174d335416f6330c5b53ce29cb8
+npm,@fluentui/react-tabs,9.12.7,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-tabs/v/9.12.7,d9c8e6baf993f95b49ab86419a202de941477c48610c7393af4fcf5c0296d5c1
+npm,@fluentui/react-tabster,9.26.20,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-tabster/v/9.26.20,1cc6c7c1e3cf7035cb1ceafc24baaa8318299a5dbb7011534f0488d2f573ce81
+npm,@fluentui/react-tag-picker,9.11.0,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-tag-picker/v/9.11.0,86994903d75b94bf2afabd11a70b5e307cd258ca03fc8079c53ff524d447e77c
+npm,@fluentui/react-tags,9.9.10,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-tags/v/9.9.10,c57e5ad5ab12850194a15bf441e307e7f9e71a53d4fe48a214d030efec75970c
+npm,@fluentui/react-teaching-popover,9.7.10,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-teaching-popover/v/9.7.10,f9e6a7f7bc055021ef69e1d54ee237845d981fa67ff49632e3bb20b0fc072801
+npm,@fluentui/react-text,9.6.22,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-text/v/9.6.22,7b1aa57f53324757be5cb1d0eb392c9b32e3c2590e5eff9b5c9a316a8052b34c
+npm,@fluentui/react-textarea,9.7.9,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-textarea/v/9.7.9,49e6bc6a3d72e4214c75c4d7921e1cba0d37ac7418b8b9daae7b7bd27ce861bc
+npm,@fluentui/react-theme,9.2.3,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-theme/v/9.2.3,06213480b586a0c24e2b2f43073b0b34ec2215672bb538c62ef7501da5a19907
+npm,@fluentui/react-toast,9.8.6,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-toast/v/9.8.6,7694ef4bcf05a972921011b8c87ca1d0a1ab99a4f35c712dc04f9a666513853a
+npm,@fluentui/react-toolbar,9.8.8,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-toolbar/v/9.8.8,c39f5de6bf43b7688ebfdeef00813bc33d997020d72f2fd9d6a65b76ad6cc4b8
+npm,@fluentui/react-tooltip,9.10.9,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-tooltip/v/9.10.9,811e60aadf999cb62ea222c4f7404f1e64ff46b35db203245b8496d7a3e7c764
+npm,@fluentui/react-tree,9.17.2,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-tree/v/9.17.2,9af39c611858c332e1f6b068c5cc7b8da2fb0e031e684389ac6ab68e19dd19cb
+npm,@fluentui/react-utilities,9.27.1,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-utilities/v/9.27.1,191406a1e5e68a598ed14e7f617d7c9f1ea47cf066971527f67df2c08673e475
+npm,@fluentui/react-virtualizer,9.0.0-alpha.116,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/react-virtualizer/v/9.0.0-alpha.116,b86570526c142f846c2ce10d5b3d8355781eff84642cdea374e995c036d5a9cb
+npm,@fluentui/tokens,1.0.0-alpha.25,MIT,frontend,obligations,https://www.npmjs.com/package/@fluentui/tokens/v/1.0.0-alpha.25,0ddf3eb3a99ffc9afea8653a7186289a31b9ede35e3e87f22875e2a384b3e922
+npm,@griffel/core,1.21.4,MIT,frontend,obligations,https://www.npmjs.com/package/@griffel/core/v/1.21.4,48bb3f5dc53e41993e466633389c61aabe4f193cf7946f4da8e777f5f166cb35
+npm,@griffel/react,1.7.8,MIT,frontend,obligations,https://www.npmjs.com/package/@griffel/react/v/1.7.8,ed6808bbc332c2c2482023fb848e38dfa3170ff4654f0f4f34577346352011f0
+npm,@griffel/style-types,1.4.3,MIT,frontend,obligations,https://www.npmjs.com/package/@griffel/style-types/v/1.4.3,a2689600e693c3df45370224fd2c81ed051d48da25e4172778ed1651f32185c4
+npm,@jridgewell/gen-mapping,0.3.13,MIT,tooling,obligations,https://www.npmjs.com/package/@jridgewell/gen-mapping/v/0.3.13,8d6579337ef8a2b88374cd0c4f59c7108f59c3a092d001a9a01b6ea953f33711
+npm,@jridgewell/remapping,2.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@jridgewell/remapping/v/2.3.5,51e582cec6f9fc2cf5d89e1091d9833d8a0f8aaeca9b42c87e75515bacdfee6d
+npm,@jridgewell/resolve-uri,3.1.3,MIT,tooling,obligations,https://www.npmjs.com/package/@jridgewell/resolve-uri/v/3.1.3,ce80aa7c4678c825d4fa276e8eeb6970b8902df166f23a3603e75359cd74602b
+npm,@jridgewell/sourcemap-codec,1.6.0,MIT,tooling,obligations,https://www.npmjs.com/package/@jridgewell/sourcemap-codec/v/1.6.0,c64e07350f24b5dcbce77e6538e8369e7694f15033719d186bb4d951180a2f95
+npm,@jridgewell/trace-mapping,0.3.31,MIT,tooling,obligations,https://www.npmjs.com/package/@jridgewell/trace-mapping/v/0.3.31,0a92d9d204cf3f795c26cda50ad692e6cc537beb508989209d58996fbfd3d358
+npm,@rollup/rollup-android-arm-eabi,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-android-arm-eabi/v/4.69.3,9b20f4ff13ac1b2b2b39101d23fe3e7974769265c917d1f71bd7acaae984f7ce
+npm,@rollup/rollup-android-arm64,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-android-arm64/v/4.69.3,d8af8ea79cca89acacc50a3a5770d2e7757df83c5f8fed42ee59b051276f824e
+npm,@rollup/rollup-android-x64,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-android-x64/v/4.69.3,0e4ef9a94a05c627df08c63b3c5fce16b62d3f29d9f13054bfd527e2980c740c
+npm,@rollup/rollup-darwin-arm64,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-darwin-arm64/v/4.69.3,0db707c5418c7e56adde501d61fffb5790d551249f5d8866b3bd6fcc03e643a7
+npm,@rollup/rollup-darwin-x64,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-darwin-x64/v/4.69.3,4b71c8a8c550b7b9f087dfb42409e14429bdb9d297d41cc91abe8e704fbf6d2d
+npm,@rollup/rollup-freebsd-arm64,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-freebsd-arm64/v/4.69.3,53c8f9b63ff8aa61b78e9069850a7280e04a5b37b22ccae4023937dc4dd506ec
+npm,@rollup/rollup-freebsd-x64,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-freebsd-x64/v/4.69.3,8997bfb5c5698fade81e4ce986cd3bb4ec6cb65d870e3a89e2ffc2ac99409332
+npm,@rollup/rollup-linux-arm-gnueabihf,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-arm-gnueabihf/v/4.69.3,9c7e4961ffe0ccefc2dd3d7e39887e02ec66cd20798c894ae9f537aa1a3eea9b
+npm,@rollup/rollup-linux-arm-musleabihf,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-arm-musleabihf/v/4.69.3,a1e9c11b3a455834e9ea10843b23ccb1891008c5990c86d60b97c86e6d7a3f31
+npm,@rollup/rollup-linux-arm64-gnu,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-arm64-gnu/v/4.69.3,6fbfecfad7cafd86547daba45e20167ab181f855fc76b24ca9b7915ba91538bf
+npm,@rollup/rollup-linux-arm64-musl,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-arm64-musl/v/4.69.3,3f80b28ee18cbfcc5d4e8d4f380f6a5a388490095faeb48239324a15bdaf292c
+npm,@rollup/rollup-linux-loong64-gnu,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-loong64-gnu/v/4.69.3,c3c4ebd90aa08cb5a3f7183a3eda0e788e2e4a723ac764213f36a7d915a64bb9
+npm,@rollup/rollup-linux-loong64-musl,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-loong64-musl/v/4.69.3,033bd9bdbf515650ddd40cc82c2fe1995dd53f9df5c782fbf891fb77dc2d89f1
+npm,@rollup/rollup-linux-ppc64-gnu,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-ppc64-gnu/v/4.69.3,731e85ef481f67659f3519ca15265274f5ebfddb423a5c4b88fd550db65a3795
+npm,@rollup/rollup-linux-ppc64-musl,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-ppc64-musl/v/4.69.3,de09988321e50087f4a2ca5993f5f75898593f5b346ea879b77d18d8a8bff2f0
+npm,@rollup/rollup-linux-riscv64-gnu,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-riscv64-gnu/v/4.69.3,4cd5919b2f075bc1985e7dcddd6d5dd5b2c714906cdb750daef513ccd75e8d13
+npm,@rollup/rollup-linux-riscv64-musl,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-riscv64-musl/v/4.69.3,769b3c7ec3ccb692fb2e05e8f9ded63abf347741006d2e68d10a5453b0eab6ed
+npm,@rollup/rollup-linux-s390x-gnu,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-s390x-gnu/v/4.69.3,cb4ba45ac56062a1758ebce4aa3c6a5b4fa1b103c710f98474b4715c68029484
+npm,@rollup/rollup-linux-x64-gnu,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-x64-gnu/v/4.69.3,a1594705eedf2117a4c7e77d02bacc0e1670afaeac7bcc97fab47d8d2fe99aed
+npm,@rollup/rollup-linux-x64-musl,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-linux-x64-musl/v/4.69.3,88c6dabf308b84ba5f23853c87feb28df584856618d95bdeba222a0bae400b9e
+npm,@rollup/rollup-openbsd-x64,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-openbsd-x64/v/4.69.3,fa8d953b98146d24234bc675d8e7d5578f6581a67a82af20698ef4107c7c4d7d
+npm,@rollup/rollup-openharmony-arm64,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-openharmony-arm64/v/4.69.3,c15a71264e6153a714e96c128a38c17d2d5390494b61691d6b9d1e041250e0a8
+npm,@rollup/rollup-win32-arm64-msvc,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-win32-arm64-msvc/v/4.69.3,d6859ff42f1b49e2bc08e6f3c557ce43c0bd2d4d7afebf5be85d021e427d01f6
+npm,@rollup/rollup-win32-ia32-msvc,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-win32-ia32-msvc/v/4.69.3,32a798ed459e1c388b4763dfee6ed66b76ff9d7e185a2a7217ebad676b0f7c3b
+npm,@rollup/rollup-win32-x64-gnu,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-win32-x64-gnu/v/4.69.3,992c791ed700310279845c617b742f7168e9fe736aefd6cf97bfa4ccd55bacff
+npm,@rollup/rollup-win32-x64-msvc,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/@rollup/rollup-win32-x64-msvc/v/4.69.3,4cd0203898e225edfef2dca164c8263c6ba756b10f01ad9eb31330f34121baba
+npm,@swc/helpers,0.5.24,Apache-2.0,frontend,obligations,https://www.npmjs.com/package/@swc/helpers/v/0.5.24,43c867d82bebfa81c9bcdff01b7679cfca4a0991c1719214d502f4aad523908b
+npm,@tailwindcss/node,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/node/v/4.3.5,359fd89b0a560c6dc5f6655aca0e6648cc1f44a2e7321916777a8fbdfaefbe9b
+npm,@tailwindcss/oxide,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide/v/4.3.5,bcb0b1810f3e2ff389347828aae82f9f9b5a8385381f31ad9682666166033ab4
+npm,@tailwindcss/oxide-android-arm64,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-android-arm64/v/4.3.5,98c5e95e86b9cf3f602bc77d0dadd4777f37266f46d9afc7c8e222fbc34fc8bc
+npm,@tailwindcss/oxide-darwin-arm64,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-darwin-arm64/v/4.3.5,fe1ef2ab8359f61d052f6c7b93b89e21145e1b8591857937c8a03157b065eaac
+npm,@tailwindcss/oxide-darwin-x64,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-darwin-x64/v/4.3.5,c4a09b9271d8c0c7c62e0ef857b8f534d627341a2f7f0fc9078e56bba1027dd5
+npm,@tailwindcss/oxide-freebsd-x64,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-freebsd-x64/v/4.3.5,e3f6b61174d37dd4d2c09201c6c0ff26bb3a56dd176f002a95241a8fa5e55add
+npm,@tailwindcss/oxide-linux-arm-gnueabihf,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-linux-arm-gnueabihf/v/4.3.5,fa9b0aae3b3c060983fd88546efaace0943d748cdab1d9549e2269dede27af47
+npm,@tailwindcss/oxide-linux-arm64-gnu,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-linux-arm64-gnu/v/4.3.5,1885c45c1b3ca5207f4bb1f7196da2a14373e4e0f5ed8c633a558e7ec6f31478
+npm,@tailwindcss/oxide-linux-arm64-musl,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-linux-arm64-musl/v/4.3.5,3d5082b380e688920f37f98b77e26e0aef0f7f199bf51d1febb240c708113eac
+npm,@tailwindcss/oxide-linux-x64-gnu,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-linux-x64-gnu/v/4.3.5,b37b02b7ff5444ad0e8b759b83dde9cadbf2003f352f9ab471ac536210cfc8fd
+npm,@tailwindcss/oxide-linux-x64-musl,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-linux-x64-musl/v/4.3.5,d721bfede95b957dbf0a072f9e2b345ea78a27b2e1aa4eb65ad70d9322308324
+npm,@tailwindcss/oxide-wasm32-wasi,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-wasm32-wasi/v/4.3.5,4b1c26085c7a67f720368056cb0d81e397873821bf093183677811d2609d52ae
+npm,@emnapi/core,1.11.3,MIT,tooling,obligations,https://www.npmjs.com/package/@emnapi/core/v/1.11.3,7285ab68c5674c07fe34ccc0e9506212822d9fed178d9fa4ac797f131ccd8eff
+npm,@emnapi/runtime,1.11.3,MIT,tooling,obligations,https://www.npmjs.com/package/@emnapi/runtime/v/1.11.3,817835010fe58962f1d7ada878ea4cf878b14884ad6402c3f7accfbaede95c47
+npm,@emnapi/wasi-threads,1.2.3,MIT,tooling,obligations,https://www.npmjs.com/package/@emnapi/wasi-threads/v/1.2.3,028c731635ea115dd7a34fa37403fbb0a0b3be3cab39675b71bce1c737ce0166
+npm,@napi-rs/wasm-runtime,1.2.2,MIT,tooling,obligations,https://www.npmjs.com/package/@napi-rs/wasm-runtime/v/1.2.2,23ed262d6b05ced4b151f9fc95031ec845232c468c95928e73656afc6a9e9e21
+npm,@tybys/wasm-util,0.10.3,MIT,tooling,obligations,https://www.npmjs.com/package/@tybys/wasm-util/v/0.10.3,525720a0d1c23f547030fa49274748ad62cb0898b7665617d85a8427fe521296
+npm,tslib,2.8.1,0BSD,tooling,obligations,https://www.npmjs.com/package/tslib/v/2.8.1,9fa1a03a4915ca0c54dfa2eac0aa8176d6707786dcdef070477927cb6a23016b
+npm,@tailwindcss/oxide-win32-arm64-msvc,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-win32-arm64-msvc/v/4.3.5,d8d4abe737b8b3b42e5740222e9cbca4e868e14b519fa563a3ee8352d4f515df
+npm,@tailwindcss/oxide-win32-x64-msvc,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/oxide-win32-x64-msvc/v/4.3.5,aee08c9414578fa567b38d81a31cba246a69997563296d8ba749054f6149c296
+npm,@tailwindcss/vite,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/@tailwindcss/vite/v/4.3.5,7da5be882589e33ebcd409ddd6e9dfc825638a5bc4b1da4aa5095e40338358ed
+npm,@tauri-apps/cli,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli/v/2.13.0,de7ccaec7b06c7d1be2affbfbdbd16a83e180cb360d2826ae67298ea46e0d99e
+npm,@tauri-apps/cli-darwin-arm64,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-darwin-arm64/v/2.13.0,89cb4850945e75042529301c5fa019aca9f7334a7ff91f4bc7196801206642dd
+npm,@tauri-apps/cli-darwin-x64,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-darwin-x64/v/2.13.0,d5f435b51028d035e19b02819820ac2d79eca514002c7314cbf78cf5556c1e2f
+npm,@tauri-apps/cli-linux-arm-gnueabihf,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-linux-arm-gnueabihf/v/2.13.0,9ef01319193ef520c42b451e64aad381166ded58e1fc89f63d725ba08364b2da
+npm,@tauri-apps/cli-linux-arm64-gnu,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-linux-arm64-gnu/v/2.13.0,0711656fe3a9af7cef4adf7fccf98ca965bbe8edf5b0cb3437e710455ace95dd
+npm,@tauri-apps/cli-linux-arm64-musl,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-linux-arm64-musl/v/2.13.0,97c3fbb167e22f88ec46026546cda9e5503b4a5e74ff68849c8aac169766fede
+npm,@tauri-apps/cli-linux-riscv64-gnu,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-linux-riscv64-gnu/v/2.13.0,4493e7689ba3b7d43d9a532e713ec38efbc38d581c1d2c3d4aa1574579c6e5b0
+npm,@tauri-apps/cli-linux-x64-gnu,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-linux-x64-gnu/v/2.13.0,f54add50651c0ed260d2c015a041e5db6a78e19de86ad193a335141a1d0c0680
+npm,@tauri-apps/cli-linux-x64-musl,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-linux-x64-musl/v/2.13.0,b1c8734a6d5b4c1c4954fde1163fd0723c4d3d2fcfb2e59a81aab1d5e2d5178e
+npm,@tauri-apps/cli-win32-arm64-msvc,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-win32-arm64-msvc/v/2.13.0,1e854e5feec9dee8108a65a77002dc33b0719f2e58804ceb6d56b1a4a2deae22
+npm,@tauri-apps/cli-win32-ia32-msvc,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-win32-ia32-msvc/v/2.13.0,b92eb4af14b923aadcccd0364d3c0fce97ead1cbe3e2d05b5b84f963146cc4d6
+npm,@tauri-apps/cli-win32-x64-msvc,2.13.0,Apache-2.0 OR MIT,tooling,obligations,https://www.npmjs.com/package/@tauri-apps/cli-win32-x64-msvc/v/2.13.0,067f1b2abd79e3fc29519a788047a3ec261ee3e797e81f56a050f2fcb708b15e
+npm,@types/estree,1.0.11,MIT,tooling,obligations,https://www.npmjs.com/package/@types/estree/v/1.0.11,d4843d448cc3eef85c8edcda4b3813c4d95a05bd8dd0d619d13d6663e62b613d
+npm,@types/react,19.3.3,MIT,frontend,obligations,https://www.npmjs.com/package/@types/react/v/19.3.3,fd255226b250022a8b5909526c21fa08f64a21b85dee7f271b5584624de13e7c
+npm,@types/react-dom,19.3.0,MIT,tooling,obligations,https://www.npmjs.com/package/@types/react-dom/v/19.3.0,4d8ed45d8ca1673b9e27017726cc0f97f65a177cb1499efd9d09f484d4e81f5c
+npm,csstype,3.2.4,MIT,frontend,obligations,https://www.npmjs.com/package/csstype/v/3.2.4,1332b280b51c21463a0b2c04dfa661ac0b79ded1e18396a5070653dbded3723f
+npm,detect-libc,2.1.2,Apache-2.0,tooling,obligations,https://www.npmjs.com/package/detect-libc/v/2.1.2,7dd1df313a536173262819967c939cb15ea920a6dd9b1b6f124063f3d74ba463
+npm,embla-carousel,8.6.0,MIT,frontend,obligations,https://www.npmjs.com/package/embla-carousel/v/8.6.0,d5c2c978808c463d667c4314a4039f1a865276a4daf09458ad3f2a4b029805c1
+npm,embla-carousel-autoplay,8.6.0,MIT,frontend,obligations,https://www.npmjs.com/package/embla-carousel-autoplay/v/8.6.0,c1a075fae4503a8e9220d5f9df3819bd60f45d067e514fbf7e89e5d8eebe82ab
+npm,embla-carousel-fade,8.6.0,MIT,frontend,obligations,https://www.npmjs.com/package/embla-carousel-fade/v/8.6.0,cf24dbb74ea6ec08879679058f570235517713d213c7d6a3b38dd5aabccb8706
+npm,enhanced-resolve,5.27.1,MIT,tooling,obligations,https://www.npmjs.com/package/enhanced-resolve/v/5.27.1,7b11e666cd88429b503f74773595462c4665e955b9c07263fc194164ae3394c3
+npm,esbuild,0.25.12,MIT,tooling,obligations,https://www.npmjs.com/package/esbuild/v/0.25.12,2d519a80bfd174247d8c092d170227cb3a48674f066809580332d27abf0c2a5e
+npm,fdir,6.5.0,MIT,tooling,obligations,https://www.npmjs.com/package/fdir/v/6.5.0,1b30d7d350499f021d56e9f6653e723c746d253d482bffa4c7fc6a2a578b0a44
+npm,fsevents,2.3.3,MIT,tooling,obligations,https://www.npmjs.com/package/fsevents/v/2.3.3,b9f892b7d399e73de65849e3647094e648ff91c0a03e4460ac0fdcd335df2704
+npm,graceful-fs,4.2.12,BlueOak-1.0.0,tooling,obligations,https://www.npmjs.com/package/graceful-fs/v/4.2.12,bc37c38bce7d4c45bcefd17240ba9cb5ca08b26be5707921deeba80f51767d65
+npm,jiti,2.7.0,MIT,tooling,obligations,https://www.npmjs.com/package/jiti/v/2.7.0,bd23f997d32af282912067261db4ca2571832ff03b93971f482c8f4a0fe79da0
+npm,keyborg,3.498.0,MIT,frontend,obligations,https://www.npmjs.com/package/keyborg/v/3.498.0,299baa6934ea3ceb9208ed868b2f58dbf230af20fce792c5495bfc15f835b59d
+npm,lightningcss,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss/v/1.33.0,fded3512a5f9e80975826cb23a5101e55d6b6368f995adf974c8d7e192730476
+npm,lightningcss-android-arm64,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-android-arm64/v/1.33.0,31209b68d852b26a2838d6c4ca89b098080ea846163de8bee905dd89534f594a
+npm,lightningcss-darwin-arm64,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-darwin-arm64/v/1.33.0,62bf949225e02670001fe74556d0ae34ab9017cfd46899353f0e75cf50d94406
+npm,lightningcss-darwin-x64,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-darwin-x64/v/1.33.0,6cf2078a08e590ebf4f89c0c69e76fbd6fe97092fe690fe63df121a135dfb0e3
+npm,lightningcss-freebsd-x64,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-freebsd-x64/v/1.33.0,18307beb5b803fa96b6a8deef06ec03e9cf457f3f36f38bf0c7dadf37263a0fa
+npm,lightningcss-linux-arm-gnueabihf,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-linux-arm-gnueabihf/v/1.33.0,d7ed80c0c551c60f45b5690ab82450030a88169621e0896ee1bec8bf98fd86e4
+npm,lightningcss-linux-arm64-gnu,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-linux-arm64-gnu/v/1.33.0,f3fd14f4a9e8f41c632aa2b4a5ae2cf408cdda0cf9c8172884005c9c2b2e31ca
+npm,lightningcss-linux-arm64-musl,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-linux-arm64-musl/v/1.33.0,a808ed304bc4f3fdc75688195acbd0122bfcf04d0ca511e565501050a38df72e
+npm,lightningcss-linux-x64-gnu,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-linux-x64-gnu/v/1.33.0,9778561c17f398493ba26bc9600b9ab46fba051779eb468045e42cdad52da20f
+npm,lightningcss-linux-x64-musl,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-linux-x64-musl/v/1.33.0,8180ca59e377854f135b68469a25055fb9d875bf99b155ddaa1cc28efa29a7c0
+npm,lightningcss-win32-arm64-msvc,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-win32-arm64-msvc/v/1.33.0,6e57aa3e476d4fb7031b0ead212f4315485bd8d8cb69f3daa1c5313fbde0bb14
+npm,lightningcss-win32-x64-msvc,1.33.0,MPL-2.0,tooling,obligations,https://www.npmjs.com/package/lightningcss-win32-x64-msvc/v/1.33.0,951f0087de5fafeecb794b3abbf521f3e3125345ab094a71307c05ec155282ae
+npm,magic-string,1.4.5,MIT,tooling,obligations,https://www.npmjs.com/package/magic-string/v/1.4.5,79844f65f3269790e7c9924f1dd49bfd8896deca78d5748206a46fb5b59d85df
+npm,nanoid,3.3.20,MIT,tooling,obligations,https://www.npmjs.com/package/nanoid/v/3.3.20,f21b4d3855702d4b4054748e5e3cc3a2bccdfdd98936946be0110d2198edae96
+npm,picocolors,1.1.1,ISC,tooling,obligations,https://www.npmjs.com/package/picocolors/v/1.1.1,469edbe4663b07f19026f60ec43744bad678caa89a6be7bf6c4692e2967ddf9d
+npm,picomatch,4.0.7,MIT,tooling,obligations,https://www.npmjs.com/package/picomatch/v/4.0.7,f5b19326b62bc9009139f82d9b3400421edf9fc0ade0212d49d1bac349659d77
+npm,postcss,8.5.34,MIT,tooling,obligations,https://www.npmjs.com/package/postcss/v/8.5.34,feea1cb3d34f47ca4c5e2c2047c754e6a97dad0fba3a8d5996a81ddb509fc767
+npm,react,19.3.1,MIT,frontend,obligations,https://www.npmjs.com/package/react/v/19.3.1,ecf8c02b9096a7813842d87fae50a707a8809c5c3d0ec6b359ac51d40188ff6f
+npm,react-dom,19.3.1,MIT,frontend,obligations,https://www.npmjs.com/package/react-dom/v/19.3.1,2d72d7d33a8b0fea5614e1b415d06470877efa8eebbdf638cee04e5b83c2c7a5
+npm,rollup,4.69.3,MIT,tooling,obligations,https://www.npmjs.com/package/rollup/v/4.69.3,10809a0ad5b2ba410d4ecc58643daf459ada436590b317adf71d8f9951bbcf82
+npm,rtl-css-js,1.16.1,MIT,frontend,obligations,https://www.npmjs.com/package/rtl-css-js/v/1.16.1,8c54d40fd8ec7da3552f01b4fd4d355d509d5c110f3f0fef556a79f052ecd755
+npm,scheduler,0.28.0,MIT,frontend,obligations,https://www.npmjs.com/package/scheduler/v/0.28.0,64d2492ee21a0de21de22120f932c242b70a0ec8a3bc85a438a9903935a26f00
+npm,source-map-js,1.3.0,BSD-3-Clause,tooling,obligations,https://www.npmjs.com/package/source-map-js/v/1.3.0,155dfe61bd547dc0bdc8755c285a47aa8601c2690ebfbb4456e77a2fa54cdb5e
+npm,stylis,4.4.0,MIT,frontend,obligations,https://www.npmjs.com/package/stylis/v/4.4.0,67fbe6f16c3efcd7cec3ea029c3b81450fe2a3ffa63e5fe2506dd98db2848cf2
+npm,tabster,8.9.0,MIT,frontend,obligations,https://www.npmjs.com/package/tabster/v/8.9.0,7eb6b9fe4146975152160b5980a8793599661b3807b45aaac1abbb98d0ce5827
+npm,tailwindcss,4.3.5,MIT,tooling,obligations,https://www.npmjs.com/package/tailwindcss/v/4.3.5,7ae9a23d9bbd2e7a7b1fb22a05283670a575b69694ea70bd8813b17e60e1de44
+npm,tapable,2.3.4,MIT,tooling,obligations,https://www.npmjs.com/package/tapable/v/2.3.4,e434a86420ba510f63df21bcea8a6921597dfd8f3c9013c175f8cc9fdc4bad9a
+npm,tinyglobby,0.2.17,MIT,tooling,obligations,https://www.npmjs.com/package/tinyglobby/v/0.2.17,418710fc9fbf23a1dd44eb53d2ed9a3048a868e0b409ac78d4a036119ebf773a
+npm,tslib,2.9.1,0BSD,frontend,obligations,https://www.npmjs.com/package/tslib/v/2.9.1,2c4952edc58f8c1f3d13e2a163a73ca40a08b30bac32161a3e1041d794d9ca1c
+npm,typescript,5.9.3,Apache-2.0,tooling,obligations,https://www.npmjs.com/package/typescript/v/5.9.3,80f0d5d237c08c433b4cee823d75c4f54469beee86cc2fad5e1800f86b6243d8
+npm,use-sync-external-store,1.7.0,MIT,frontend,obligations,https://www.npmjs.com/package/use-sync-external-store/v/1.7.0,35be59925d6115a0a4a0bfd6fea5894d33e9742655a5266e55e6e42fb70b91d0
+npm,vite,6.4.6,MIT,tooling,obligations,https://www.npmjs.com/package/vite/v/6.4.6,6d02415c8c3330e85b681c170523a3f727a55b65be2486401ef547539b89fe29
+npm,wavesurfer.js,7.12.12,BSD-3-Clause,frontend,obligations,https://www.npmjs.com/package/wavesurfer.js/v/7.12.12,45be74e042d8a2206099483c7bfc0ee069f4fabb5daf9c15f3b2727fd3822c67
+rust,adler2,2.0.1,0BSD OR MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/adler2/2.0.1,320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa
+rust,aho-corasick,1.1.5,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/aho-corasick/1.1.5,c982642fa9e8606056828ee9a8505737230110bb1099153c79efe865c59d12ba
+rust,alloc-no-stdlib,3.0.0,BSD-3-Clause,windows-graph,obligations,https://crates.io/crates/alloc-no-stdlib/3.0.0,c2fb6cfd47bf496ff64095c20eaba0c201404ee38714d4142fcfa1dc334fcc7a
+rust,alloc-stdlib,0.3.0,BSD-3-Clause,windows-graph,obligations,https://crates.io/crates/alloc-stdlib/0.3.0,0b5c1865780388bfa186411ab5f247819487fc4864c6e9c3106611fa347586e1
+rust,android_system_properties,0.1.7,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/android_system_properties/0.1.7,204ddd8b860c1ff4b89d3cef1d23180caa4d0c34d34c9c2b009bc441ffb94d0f
+rust,anyhow,1.0.105,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/anyhow/1.0.105,2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902
+rust,async-channel,2.5.0,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/async-channel/2.5.0,924ed96dd52d1b75e9c1a3e6275715fd320f5f9439fb5a4a11fa51f4221158d2
+rust,atk,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/atk/0.19.0,780a62f5d3373a8461bdc9258527bd03fe9299779446681199005712b24cc1d7
+rust,atk-sys,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/atk-sys/0.19.0,56fd0f13d1dedae306538653b8e42034a2260d1ac3ee920e7a5c31475d7184a5
+rust,atomic-waker,1.1.2,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/atomic-waker/1.1.2,1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0
+rust,autocfg,1.5.1,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/autocfg/1.5.1,f2032f911046de80f0a198e0901378627c33f59ea0ac00e363d481118bd70a53
+rust,base64,0.21.7,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/base64/0.21.7,9d297deb1925b89f2ccc13d7635fa0714f12c87adce1c75356b39ca9b7178567
+rust,base64,0.23.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/base64/0.23.1,ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5
+rust,bit-set,0.11.1,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/bit-set/0.11.1,56d87354e4229f54a44f7bf2435906a4656dba36026ab6eaca629a2c436a691c
+rust,bit-vec,0.10.2,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/bit-vec/0.10.2,72503af1e72be411d74ca45cd6b309878fcb35354e252fc2a3a8bda3a97082a0
+rust,bitflags,2.13.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/bitflags/2.13.2,3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06
+rust,block-buffer,0.12.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/block-buffer/0.12.1,d2f6c7dbe95a6ed67ad9f18e57daf93a2f034c524b99fd2b76d18fdfeb6660aa
+rust,block2,0.6.2,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/block2/0.6.2,cdeb9d870516001442e364c5220d3574d2da8dc765554b4a617230d33fa58ef5
+rust,brotli,9.1.5,BSD-3-Clause AND MIT,windows-graph,obligations,https://crates.io/crates/brotli/9.1.5,8aa80dae1bf2461007e6b64308edc7c59b1aca84e5b0fc59dc0a22606d897a86
+rust,brotli-decompressor,6.4.2,BSD-3-Clause/MIT,windows-graph,obligations,https://crates.io/crates/brotli-decompressor/6.4.2,968e28b51837a735d00f25c8d10cca6ab376cec4813a65bb8eab1bbce97502c2
+rust,bs58,0.5.1,MIT/Apache-2.0,windows-graph,obligations,https://crates.io/crates/bs58/0.5.1,bf88ba1141d185c399bee5288d850d63b8369520c1eafc32a0430b5b6c287bf4
+rust,bumpalo,3.20.4,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/bumpalo/3.20.4,87a0cf66fd1eb2fb7b822cb78370d82303750809bc6ba855f3f58e517d3238db
+rust,bytemuck,1.25.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/bytemuck/1.25.2,95832e849adfb21180ccb6826a99da14e5d266ae5c2e668e1602cf234f153797
+rust,byteorder,1.5.1,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/byteorder/1.5.1,34fb07aac3b9f547c7af8dc897dfe73c10847b6c71130c364bdd7891d979c816
+rust,bytes,1.12.2,MIT,windows-graph,obligations,https://crates.io/crates/bytes/1.12.2,776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c
+rust,cairo-rs,0.22.11,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/cairo-rs/0.22.11,62bf7f026ae17fe688938438ec1da2b69f69832f1428a17258f6ee9a7f6e1815
+rust,cairo-sys-rs,0.22.9,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/cairo-sys-rs/0.22.9,ee548131103ad8f698c6725669647b9c757b3b66992dd6a026037596417bee21
+rust,camino,1.2.6,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/camino/1.2.6,bbbad30e4b4c14a39e3cc8aed085a12a327257c316619c93581e017bc52be591
+rust,cargo-platform,0.3.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/cargo-platform/0.3.3,dd0061da739915fae12ea00e16397555ed4371a6bb285431aab930f61b0aa4ba
+rust,cargo_metadata,0.23.1,MIT,windows-graph,obligations,https://crates.io/crates/cargo_metadata/0.23.1,ef987d17b0a113becdd19d3d0022d04d7ef41f9efe4f3fb63ac44ba61df3ade9
+rust,cargo_toml,1.0.1,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/cargo_toml/1.0.1,82f4b26e751e711a5302649417f2da046dce6391b2ea30a4820f37462314f0b9
+rust,cc,1.13.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/cc/1.13.0,53b4e5299ae8fd0d9e848f3efafd5b4feed729b8c731df9d62375cb1efdc3f4e
+rust,cesu8,1.1.0,Apache-2.0/MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/cesu8/1.1.0,6d43a04d8753f35258c91f8ec639f792891f748a1edbd759cf1dcea3382ad83c
+rust,cfb,0.14.0,MIT,windows-graph,obligations,https://crates.io/crates/cfb/0.14.0,a347dcabdae9c31b0825fd6a8bed285ec9c2acb89c47827126d52fa4f59cece3
+rust,cfg-expr,0.20.11,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/cfg-expr/0.20.11,edd44d82755fb9210fb10d9daf8dd7e522da0efe1d5f263cffc5db07725663ff
+rust,cfg-if,1.0.5,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/cfg-if/1.0.5,4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600
+rust,chrono,0.4.45,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/chrono/0.4.45,1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327
+rust,combine,4.6.9,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/combine/4.6.9,4356eba6976435498d05a311ee9fc486da3bc81c200d3f0d7dd9703b41913f92
+rust,concurrent-queue,2.5.0,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/concurrent-queue/2.5.0,4ca0197aee26d1ae37445ee532fefce43251d24cc7c166799f4d46817f1d3973
+rust,const-oid,0.10.3,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/const-oid/0.10.3,be95d4a884358a21a199689323c29e9256b4a1b315e22f183d155422041d3a9a
+rust,cookie,0.18.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/cookie/0.18.3,d55f2d6c30eeec7d5c6f98bd4395d4abb1895629eab97ee6522d340623615f8a
+rust,core-foundation,0.10.1,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/core-foundation/0.10.1,b2a6cd9ae233e7f62ba4e9353e81a88df7fc8a5987b8d445b4d90c879bd156f6
+rust,core-foundation-sys,0.8.7,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/core-foundation-sys/0.8.7,773648b94d0e5d620f64f280777445740e61fe701025087ec8b57f45c791888b
+rust,core-graphics,0.25.0,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/core-graphics/0.25.0,064badf302c3194842cf2c5d61f56cc88e54a759313879cdf03abdd27d0c3b97
+rust,core-graphics-types,0.2.0,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/core-graphics-types/0.2.0,3d44a101f213f6c4cdc1853d4b78aef6db6bdfa3468798cc1d9912f4735013eb
+rust,cpufeatures,0.3.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/cpufeatures/0.3.1,5ca28b0ae3115b884660db4118d803791fd6756b6e88f39c0f3f7859060d7566
+rust,crc32fast,1.5.6,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/crc32fast/1.5.6,fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945
+rust,crossbeam-channel,0.5.17,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/crossbeam-channel/0.5.17,98b0cc327b5bc766e7fda9c9260cc0fa81b43a8e240440422dff70788e3f9ef1
+rust,crossbeam-utils,0.8.23,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/crossbeam-utils/0.8.23,a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6
+rust,crypto-common,0.2.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/crypto-common/0.2.2,ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453
+rust,cssparser,0.38.0,MPL-2.0,windows-graph,obligations,https://crates.io/crates/cssparser/0.38.0,11119743ad110e8c1bdccd930d7f5c30c99e5fc76a7b63ec9807e84eef0c5f59
+rust,cssparser-macros,0.7.1,MPL-2.0,windows-graph,obligations,https://crates.io/crates/cssparser-macros/0.7.1,d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a
+rust,ctor,1.0.14,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/ctor/1.0.14,ea691ed9f36489d087419b8b2ba3ef27d89621380b4178c73e2445a379e4e0f4
+rust,darling,0.24.1,MIT,windows-graph,obligations,https://crates.io/crates/darling/0.24.1,ed17f5901b6630b993ca003def43f2f8ef4014fc13b047b57aad617ff32bc2ec
+rust,darling_core,0.24.1,MIT,windows-graph,obligations,https://crates.io/crates/darling_core/0.24.1,6837e2cf7485aaae18f86181d2f0e9a7ed297a025e220aeabf63fdebd3a2ddff
+rust,darling_macro,0.24.1,MIT,windows-graph,obligations,https://crates.io/crates/darling_macro/0.24.1,2ac7135c3ef02b2f7833bbeb1be5ba7f966dcde8a87c6b87f65a778d71a02785
+rust,dbus,0.9.12,Apache-2.0/MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/dbus/0.9.12,3ab69f03cc8c4340c9c8e315114e1658e6775a9b16a04357973aa21cec22b32e
+rust,deranged,0.5.9,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/deranged/0.5.9,9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e
+rust,derive_more,2.1.1,MIT,windows-graph,obligations,https://crates.io/crates/derive_more/2.1.1,d751e9e49156b02b44f9c1815bcb94b984cdcc4396ecc32521c739452808b134
+rust,derive_more-impl,2.1.1,MIT,windows-graph,obligations,https://crates.io/crates/derive_more-impl/2.1.1,799a97264921d8623a957f6c3b9011f3b5492f557bbb7a5a19b7fa6d06ba8dcb
+rust,digest,0.11.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/digest/0.11.3,f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2
+rust,dirs,7.0.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/dirs/7.0.0,8d57d423b3c82e89b9a24ca3091fee61f456a26edbd28d26c65906f4bc1dcd8f
+rust,dirs-sys,0.5.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/dirs-sys/0.5.0,e01a3366d27ee9890022452ee61b2b63a67e6f13f58900b651ff5665f0bb1fab
+rust,dispatch2,0.3.1,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/dispatch2/0.3.1,1e0e367e4e7da84520dedcac1901e4da967309406d1e51017ae1abfb97adbd38
+rust,displaydoc,0.2.7,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/displaydoc/0.2.7,c6232dd377dcc64799954cbd3a9bb882e9cdc1308ccd87b1c098f1fb2eaf82a8
+rust,dlopen2,0.8.2,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/dlopen2/0.8.2,5e2c5bd4158e66d1e215c49b837e11d62f3267b30c92f1d171c4d3105e3dc4d4
+rust,dlopen2_derive,0.4.3,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/dlopen2_derive/0.4.3,0fbbb781877580993a8707ec48672673ec7b81eeba04cfd2310bd28c08e47c8f
+rust,dom_query,0.30.0,MIT,windows-graph,obligations,https://crates.io/crates/dom_query/0.30.0,b35b4f772a1a8b88e5545a67c2d3a62a93d4edccc5a68f2145fe52e39c96d275
+rust,dpi,0.1.2,Apache-2.0 AND MIT,windows-graph,obligations,https://crates.io/crates/dpi/0.1.2,d8b14ccef22fc6f5a8f4d7d768562a182c04ce9a3b3157b91390b52ddfdf1a76
+rust,dtoa,1.0.11,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/dtoa/1.0.11,4c3cf4824e2d5f025c7b531afcb2325364084a16806f6d47fbc1f5fbd9960590
+rust,dtoa-short,0.3.5,MPL-2.0,windows-graph,obligations,https://crates.io/crates/dtoa-short/0.3.5,cd1511a7b6a56299bd043a9c167a6d2bfb37bf84a6dfceaba651168adfb43c87
+rust,dunce,1.0.5,CC0-1.0 OR MIT-0 OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/dunce/1.0.5,92773504d58c093f6de2459af4af33faa518c13451eb8f2b5698ed3d36e7c813
+rust,dyn-clone,1.0.20,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/dyn-clone/1.0.20,d0881ea181b1df73ff77ffaaf9c7544ecc11e82fba9b5f27b262a3c73a332555
+rust,embed-resource,3.0.12,MIT,windows-graph,obligations,https://crates.io/crates/embed-resource/3.0.12,6168487b5e7eb2673e6efe1200b1848016e436a6ca0b8031bf04bd9d493a249f
+rust,embed_plist,1.2.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/embed_plist/1.2.2,4ef6b89e5b37196644d8796de5268852ff179b44e96276cf4290264843743bb7
+rust,equivalent,1.0.3,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/equivalent/1.0.3,00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826
+rust,erased-serde,0.4.11,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/erased-serde/0.4.11,1e59b668157f32d3459d4bd634861a06ffa2503a461ca5f0916b9f0252605e66
+rust,event-listener,5.4.2,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/event-listener/5.4.2,5a23add41df1562121a9393cb065eab5146a1242410f23a644851e90cfd669d2
+rust,event-listener-strategy,0.5.4,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/event-listener-strategy/0.5.4,8be9f3dfaaffdae2972880079a491a1a8bb7cbed0b8dd7a347f668b4150a3b93
+rust,fastrand,2.5.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/fastrand/2.5.0,da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223
+rust,fdeflate,0.3.7,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/fdeflate/0.3.7,1e6853b52649d4ac5c0bd02320cddc5ba956bdb407c4b75a2c6b75bf51500f8c
+rust,field-offset,0.3.6,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/field-offset/0.3.6,38e2275cc4e4fc009b0669731a1e5ab7ebf11f469eaede2bab9309a5b4d6057f
+rust,find-msvc-tools,0.1.17,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/find-msvc-tools/0.1.17,f35b0b9b788e7109a8eb0607f5c8a13495edee3ef8e246f60f0664a7cd25b277
+rust,flate2,1.1.11,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/flate2/1.1.11,626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4
+rust,fnv,1.0.7,Apache-2.0 / MIT,windows-graph,obligations,https://crates.io/crates/fnv/1.0.7,3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1
+rust,foldhash,0.2.0,Zlib,windows-graph,obligations,https://crates.io/crates/foldhash/0.2.0,77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb
+rust,foreign-types,0.5.0,MIT/Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/foreign-types/0.5.0,d737d9aa519fb7b749cbc3b962edcf310a8dd1f4b67c91c4f83975dbdd17d965
+rust,foreign-types-macros,0.2.4,MIT/Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/foreign-types-macros/0.2.4,ea5190182e6915eb873ddbc16e23b711b6eb1f9c00a0d0a3a91b5f6228475225
+rust,foreign-types-shared,0.3.1,MIT/Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/foreign-types-shared/0.3.1,aa9a19cbb55df58761df49b23516a86d432839add4af60fc256da840f66ed35b
+rust,form_urlencoded,1.2.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/form_urlencoded/1.2.3,afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e
+rust,futures-channel,0.3.34,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/futures-channel/0.3.34,b1f9e3d69d39e4862ffed03ed071a76f9a13ba1d9109d355b0f0aa6b15e393c4
+rust,futures-core,0.3.34,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/futures-core/0.3.34,92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e
+rust,futures-executor,0.3.34,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/futures-executor/0.3.34,031b47cf1a3c6cc8bc2fc76cd437f521619387907d469316e7c0bc278f1f5432
+rust,futures-io,0.3.34,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/futures-io/0.3.34,53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed
+rust,futures-macro,0.3.34,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/futures-macro/0.3.34,9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44
+rust,futures-sink,0.3.34,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/futures-sink/0.3.34,1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d
+rust,futures-task,0.3.34,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/futures-task/0.3.34,cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd
+rust,futures-util,0.3.34,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/futures-util/0.3.34,0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc
+rust,gdk,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gdk/0.19.0,50b79a7fa8b0e9fe6c77118e48cc00a23eb41052c190434d9cda7746418efca6
+rust,gdk-pixbuf,0.22.11,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gdk-pixbuf/0.22.11,aabb44971913eb9f7bf6747f6e88889386007d8ce8cfd1ca2735751b664e7079
+rust,gdk-pixbuf-sys,0.22.9,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gdk-pixbuf-sys/0.22.9,9d5209294ba3775f9b650bf78bfadeba4332089f2329b3e2f6ce0a4957a45bff
+rust,gdk-sys,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gdk-sys/0.19.0,463ac2e2f204918dcaeb3c34810bd7fe94448d2b8d4fa13a5ab45a4fc3e88e50
+rust,gdkwayland-sys,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gdkwayland-sys/0.19.0,82559ece0c0952519a3513ecd90638e5db59e00c851f1d3ea05ac7ff2a46942e
+rust,gdkx11,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gdkx11/0.19.0,bad7a698a74652ddba8dc348f9933f6f209fbcf3ab318f2c1fd72c6b2fa99505
+rust,gdkx11-sys,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gdkx11-sys/0.19.0,a103facf2056ce28125a49501f98beb01d1e3c9477257a8e05cfc5d3d677709e
+rust,getrandom,0.3.4,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/getrandom/0.3.4,899def5c37c4fd7b2664648c28120ecec138e4d395b459e5ca34f9cce2dd77fd
+rust,getrandom,0.4.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/getrandom/0.4.3,300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099
+rust,gio,0.22.11,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gio/0.22.11,536990682bab3b8bf68a78d298ccae69702a114290b096edf2bec6eb2e4013b3
+rust,gio-sys,0.22.11,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gio-sys/0.22.11,b9c253490f9a475047f109bf6ccb68c407e9d186b7bfab01849188f4e669e669
+rust,glib,0.22.11,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/glib/0.22.11,c9c4cbf1972a07741ae5ce9b23a582a90efc69745fc713f8b037b8d962f604da
+rust,glib-macros,0.22.11,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/glib-macros/0.22.11,d4014e54e2049108c93cf278b64e89f490849402e09b455a25dfa2098cc35093
+rust,glib-sys,0.22.11,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/glib-sys/0.22.11,8b01e8b94529c2698b98f765b887f1e001b76195c1e25d1139aa9336019e745d
+rust,glob,0.3.4,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/glob/0.3.4,e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b
+rust,gobject-sys,0.22.9,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gobject-sys/0.22.9,07595c9ba696bd9819cb6a8df39f08078f3dd679508fe052dd558492c2053834
+rust,gtk,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gtk/0.19.0,a86cafafc177054a1d555a0b302044d2b5f82e1c1e23d152a7ba252dc6bfced0
+rust,gtk-sys,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gtk-sys/0.19.0,a0e6f055c4a2ce6598b32373595b0c9985f1c7cc448afe4f09fee33fb738b488
+rust,gtk3-macros,0.19.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/gtk3-macros/0.19.0,5fcce21fcb0c4c4fc48bab8d4eee5aacdb361f85d234756430e6e793bd3d95cf
+rust,hashbrown,0.12.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/hashbrown/0.12.3,8a9ee70c43aaf417c914396645a0fa852624801b24ebb7ae78fe8272889ac888
+rust,hashbrown,0.17.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/hashbrown/0.17.2,735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc
+rust,heck,0.5.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/heck/0.5.0,2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea
+rust,hex,0.4.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/hex/0.4.3,7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70
+rust,html5ever,0.40.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/html5ever/0.40.1,456a1a377e608e555d22ddab27ac0114bc7a7b4199078108e34c2aeae6c9b130
+rust,http,1.6.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/http/1.6.0,a07dc2d082802d1782faa5b3c8ac252f3a4fc89f51e76c3f37dc2d1a5b857c05
+rust,http-body,1.1.0,MIT,windows-graph,obligations,https://crates.io/crates/http-body/1.1.0,ca2a8f2913ee65f60facd6a5905613afaa448497a0230cc41ce022d93290bc2c
+rust,http-body-util,0.1.5,MIT,windows-graph,obligations,https://crates.io/crates/http-body-util/0.1.5,23169fe34a5fbcdd3f3862e78fb9b6fccd5f02a6dc6f732547005d45631ce71c
+rust,httparse,1.10.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/httparse/1.10.1,6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87
+rust,hybrid-array,0.4.15,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/hybrid-array/0.4.15,27f864f10dfb56725ce5ce5472bc52252c8f93a4ab86327122cebf62c5f59a17
+rust,hyper,1.13.0,MIT,windows-graph,obligations,https://crates.io/crates/hyper/1.13.0,229c6ff5584df4c6becbfe00567128bac768c8cd32ebc8a8366bd81ed072e8f3
+rust,hyper-util,0.1.21,MIT,windows-graph,obligations,https://crates.io/crates/hyper-util/0.1.21,ddc03d96684f9226b8a787cdb71488417b53ab5ea8fdb1dac946cb9431cc8bff
+rust,iana-time-zone,0.1.65,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/iana-time-zone/0.1.65,e31bc9ad994ba00e440a8aa5c9ef0ec67d5cb5e5cb0cc7f8b744a35b389cc470
+rust,iana-time-zone-haiku,0.1.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/iana-time-zone-haiku/0.1.2,f31827a206f56af32e590ba56d5d2d085f558508192593743f16b2306495269f
+rust,ico,0.6.0,MIT,windows-graph,obligations,https://crates.io/crates/ico/0.6.0,d75e94d66081e4d8dcd098bd8dc5254800fea14a26389b298410158d834de167
+rust,icu_collections,2.4.0,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/icu_collections/2.4.0,fe090a42a0d3140fed8c63263ed1fecc02422cb2f4bfe55cd8de2de1b8e105dd
+rust,icu_locale_core,2.4.0,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/icu_locale_core/2.4.0,25d29b57c17c6528d0dc4c2141cfa2d08200465acb537a3909c8b9b8a4a984c0
+rust,icu_normalizer,2.4.0,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/icu_normalizer/2.4.0,404a3b8c486f205c87fe7f23ab6894d84a4ad76d6e4671ae1981ba7def87c599
+rust,icu_normalizer_data,2.4.0,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/icu_normalizer_data/2.4.0,20f0088bfb7441f7a37fa0c9e20cb1e9cba1cac6b9ce8cd2a6dc44294f8e8cbc
+rust,icu_properties,2.4.0,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/icu_properties/2.4.0,2ea83d991c56158f7cf898bf86436c1dfe7c07ee82fe88951f2695c9f37a379f
+rust,icu_properties_data,2.4.0,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/icu_properties_data/2.4.0,b98f29af82d02b163fe50161388350e743bb3107cc8e8c2f7314cb505faddfcf
+rust,icu_provider,2.4.0,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/icu_provider/2.4.0,413099315636c588ee8f011190b329b971a09a8fae9d157e01dcae8379468514
+rust,ident_case,1.0.1,MIT/Apache-2.0,windows-graph,obligations,https://crates.io/crates/ident_case/1.0.1,b9e0384b61958566e926dc50660321d12159025e767c18e043daf26b70104c39
+rust,idna,1.1.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/idna/1.1.0,3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de
+rust,idna_adapter,1.2.2,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/idna_adapter/1.2.2,cb68373c0d6620ef8105e855e7745e18b0d00d3bdb07fb532e434244cdb9a714
+rust,indexmap,1.9.3,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/indexmap/1.9.3,bd070e393353796e801d209ad339e89596eb4c8d430d18ede6a1cced8fafbd99
+rust,indexmap,2.14.2,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/indexmap/2.14.2,cc4e190f5d26ca7051642629da2c52fc03bde85a03197c99408dcd291734c855
+rust,infer,0.22.0,MIT,windows-graph,obligations,https://crates.io/crates/infer/0.22.0,f4200d433cbd5178df7797c9c2e75b348b728e39631cf14520d1e2fc424201f4
+rust,ipnet,2.12.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/ipnet/2.12.3,007d6e6b91097094791302ccc6cd0588e0700ddac5c6829035bcd71eff4dc433
+rust,itoa,1.0.19,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/itoa/1.0.19,3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4
+rust,javascriptcore-rs,2.1.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/javascriptcore-rs/2.1.0,7481d6ae0ba570cd25ac36481911395bb00715859d520da3444ad77c08762baa
+rust,javascriptcore-rs-sys,2.1.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/javascriptcore-rs-sys/2.1.0,a6d0ad3598dd4db3a85224e1447764b62f3762c9298892474a2cf3ccd1cd11ff
+rust,jiff,0.2.46,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/jiff/0.2.46,175dc66334db3b9ab9985bf8b61cfed50dc16d20964bb47f9e479adcae984a7f
+rust,jiff,1.1.0,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/jiff/1.1.0,379ed44bd4e16d3926160e2b3a78b79ca0952ef5c037f124f554842ba272ef92
+rust,jiff-core,0.1.8,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/jiff-core/0.1.8,e599b80292e597019b8b3e392de3f4bea2959ddfb8c7dff60e035e9e311a2c1b
+rust,jiff-core,1.1.0,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/jiff-core/1.1.0,0df46fc314b4f458aee614afcd8676ed6cb3637413aa359d47d2646cbc038b79
+rust,jiff-static,0.2.46,Unlicense OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/jiff-static/0.2.46,c7b1af7547d47354bc438d797e3854601bde8f8d185780c5ba4ab27afa54f1ba
+rust,jiff-static,1.1.0,Unlicense OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/jiff-static/1.1.0,27b729c549d3efb5855b3c80b0ee8ee1850d56330a127382fe2760965741c1f3
+rust,jiff-tzdb,0.1.10,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/jiff-tzdb/0.1.10,0980fca2cc272465bd60e82397607ba9f33add9e48defd77923301bbd03808f2
+rust,jiff-tzdb,1.0.0,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/jiff-tzdb/1.0.0,12e71a1b68a875a44a33bb7a1dd84392cb77145a3367a552a3cfe6a4f5cf3afc
+rust,jiff-tzdb-platform,0.1.3,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/jiff-tzdb-platform/0.1.3,875a5a69ac2bab1a891711cf5eccbec1ce0341ea805560dcd90b7a2e925132e8
+rust,jiff-tzdb-platform,1.0.0,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/jiff-tzdb-platform/1.0.0,dc65b284afcfa8f6cf189c7274c805505314a7ab975c60e1f548bff56525420e
+rust,jni,0.21.1,MIT/Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/jni/0.21.1,1a87aa2bb7d2af34197c04845522473242e1aa17c12f4935d5856491a7fb8c97
+rust,jni-sys,0.3.1,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/jni-sys/0.3.1,41a652e1f9b6e0275df1f15b32661cf0d4b78d4d87ddec5e0c3c20f097433258
+rust,jni-sys,0.4.1,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/jni-sys/0.4.1,c6377a88cb3910bee9b0fa88d4f42e1d2da8e79915598f65fb0c7ee14c878af2
+rust,jni-sys-macros,0.4.1,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/jni-sys-macros/0.4.1,38c0b942f458fe50cdac086d2f946512305e5631e720728f2a61aabcd47a6264
+rust,js-sys,0.3.107,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/js-sys/0.3.107,8dc09d2154098bbf4ef54eab6b117a3c24cbbffe94046b16ee6d6d4510584d3a
+rust,json-patch,5.0.0,MIT/Apache-2.0,windows-graph,obligations,https://crates.io/crates/json-patch/5.0.0,aa295c8f71b9bad32d060e0e145f96dcba0cc6c6171e129646140d1c96b05617
+rust,jsonptr,0.8.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/jsonptr/0.8.2,72c22d99362c7aac7d77efab6b49c2181674b165d7e6e7c755b3432ded64bf51
+rust,keyboard-types,0.8.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/keyboard-types/0.8.3,0fbe853b403ae61a04233030ae8a79d94975281ed9770a1f9e246732b534b28d
+rust,libappindicator,0.10.0,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/libappindicator/0.10.0,f57fd42f20edd22ee374ebcedda7bdecd1d5d1e76f11880d9ff2898ed2150d76
+rust,libappindicator-sys,0.10.0,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/libappindicator-sys/0.10.0,0b76d3d67eb285f611b14654cd097f52eb7e83acc2b59913147f8ac695b61149
+rust,libc,0.2.191,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/libc/0.2.191,65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a
+rust,libdbus-sys,0.2.7,Apache-2.0/MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/libdbus-sys/0.2.7,328c4789d42200f1eeec05bd86c9c13c7f091d2ba9a6ea35acdf51f31bc0f043
+rust,libloading,0.9.1,ISC,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/libloading/0.9.1,a1832accd5a4ca2795ace4d05d15c4039be15b62d3b950eff99746a990e3cc10
+rust,libredox,0.1.25,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/libredox/0.1.25,61ff90caf6077a803a240f62fdbe88645a890bbca49ef8174c3cb0404362171d
+rust,link-section,0.19.4,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/link-section/0.19.4,4d9aae57673c1a235149777a74d152f3210ebd3e3b13346d2cdb6809e566bd3c
+rust,litemap,0.8.3,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/litemap/0.8.3,47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae
+rust,lock_api,0.4.14,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/lock_api/0.4.14,224399e74b87b5f3557511d98dff8b14089b3dadafcab6bb93eab67d3aace965
+rust,log,0.4.35,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/log/0.4.35,5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c
+rust,markup5ever,0.40.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/markup5ever/0.40.0,0ab3dc68ac4a0f5719e560136778c1ee716e296030d75dbd4484e37e39e3a842
+rust,memchr,2.8.3,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/memchr/2.8.3,cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98
+rust,memoffset,0.9.1,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/memoffset/0.9.1,488016bfae457b036d996092f6cb448677611ce4449e970ceaf42695203f218a
+rust,mime,0.3.18,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/mime/0.3.18,d5848f5a9e8117cf94f2f90faac24a87ff81600ff8628c1e3deaab572e76bfa1
+rust,miniz_oxide,0.8.9,MIT OR Zlib OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/miniz_oxide/0.8.9,1fa76a2c86f704bdb222d66965fb3d63269ce38518b83cb0575fca855ebb6316
+rust,miniz_oxide,0.9.1,MIT OR Zlib OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/miniz_oxide/0.9.1,b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c
+rust,mio,1.2.5,MIT,windows-graph,obligations,https://crates.io/crates/mio/1.2.5,20521a903f02b0a573cd6840e9d0a5a0cc043d361fe924092cd70f8556cc9c4a
+rust,muda,0.22.1,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/muda/0.22.1,fe2b1ef95ccb2983c8459d869337c0d5a9e2a2c52b32a994f185111cb59f9b52
+rust,ndk,0.9.0,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/ndk/0.9.0,c3f42e7bbe13d351b6bead8286a43aac9534b82bd3cc43e47037f012ebfd62d4
+rust,ndk-context,0.1.1,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/ndk-context/0.1.1,27b02d87554356db9e9a873add8782d4ea6e3e58ea071a9adb9a2e8ddb884a8b
+rust,ndk-sys,0.6.0+11769913,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/ndk-sys/0.6.0+11769913,ee6cda3051665f1fb8d9e08fc35c96d5a244fb1be711a03b71118828afc9a873
+rust,new_debug_unreachable,1.0.6,MIT,windows-graph,obligations,https://crates.io/crates/new_debug_unreachable/1.0.6,650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086
+rust,num-conv,0.2.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/num-conv/0.2.2,521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441
+rust,num-traits,0.2.19,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/num-traits/0.2.19,071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841
+rust,num_enum,0.7.6,BSD-3-Clause OR MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/num_enum/0.7.6,5d0bca838442ec211fa11de3a8b0e0e8f3a4522575b5c4c06ed722e005036f26
+rust,num_enum_derive,0.7.6,BSD-3-Clause OR MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/num_enum_derive/0.7.6,680998035259dcfcafe653688bf2aa6d3e2dc05e98be6ab46afb089dc84f1df8
+rust,objc2,0.6.5,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2/0.6.5,08849bbd4767dfae9457696856ae1c84fe4e0281bbe4a7abff2d0e06fb7981f8
+rust,objc2-app-kit,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-app-kit/0.3.2,d49e936b501e5c5bf01fda3a9452ff86dc3ea98ad5f283e1455153142d97518c
+rust,objc2-cloud-kit,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-cloud-kit/0.3.2,73ad74d880bb43877038da939b7427bba67e9dd42004a18b809ba7d87cee241c
+rust,objc2-core-data,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-core-data/0.3.2,0b402a653efbb5e82ce4df10683b6b28027616a2715e90009947d50b8dd298fa
+rust,objc2-core-foundation,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-core-foundation/0.3.2,2a180dd8642fa45cdb7dd721cd4c11b1cadd4929ce112ebd8b9f5803cc79d536
+rust,objc2-core-graphics,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-core-graphics/0.3.2,e022c9d066895efa1345f8e33e584b9f958da2fd4cd116792e15e07e4720a807
+rust,objc2-core-image,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-core-image/0.3.2,e5d563b38d2b97209f8e861173de434bd0214cf020e3423a52624cd1d989f006
+rust,objc2-core-location,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-core-location/0.3.2,ca347214e24bc973fc025fd0d36ebb179ff30536ed1f80252706db19ee452009
+rust,objc2-core-text,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-core-text/0.3.2,0cde0dfb48d25d2b4862161a4d5fcc0e3c24367869ad306b0c9ec0073bfed92d
+rust,objc2-encode,4.1.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-encode/4.1.0,ef25abbcd74fb2609453eb695bd2f860d389e457f67dc17cafc8b8cbc89d0c33
+rust,objc2-exception-helper,0.1.1,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-exception-helper/0.1.1,c7a1c5fbb72d7735b076bb47b578523aedc40f3c439bea6dfd595c089d79d98a
+rust,objc2-foundation,0.3.2,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-foundation/0.3.2,e3e0adef53c21f888deb4fa59fc59f7eb17404926ee8a6f59f5df0fd7f9f3272
+rust,objc2-io-surface,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-io-surface/0.3.2,180788110936d59bab6bd83b6060ffdfffb3b922ba1396b312ae795e1de9d81d
+rust,objc2-quartz-core,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-quartz-core/0.3.2,96c1358452b371bf9f104e21ec536d37a650eb10f7ee379fff67d2e08d537f1f
+rust,objc2-ui-kit,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-ui-kit/0.3.2,d87d638e33c06f577498cbcc50491496a3ed4246998a7fbba7ccb98b1e7eab22
+rust,objc2-user-notifications,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-user-notifications/0.3.2,9df9128cbbfef73cda168416ccf7f837b62737d748333bfe9ab71c245d76613e
+rust,objc2-web-kit,0.3.2,Zlib OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/objc2-web-kit/0.3.2,b2e5aaab980c433cf470df9d7af96a7b46a9d892d521a2cbbb2f8a4c16751e7f
+rust,once_cell,1.21.4,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/once_cell/1.21.4,9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50
+rust,option-ext,0.2.0,MPL-2.0,windows-graph,obligations,https://crates.io/crates/option-ext/0.2.0,04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d
+rust,pango,0.22.9,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/pango/0.22.9,0b2022dbbd82e1c42bd950a6f1df9b98c796e725dce5ec275e03cbf9772e4efa
+rust,pango-sys,0.22.11,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/pango-sys/0.22.11,dd6be7bdb6cde4c49703315c1818a14382ce500dce57179a8d05f1c5efe4955f
+rust,parking,2.2.1,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/parking/2.2.1,f38d5652c16fde515bb1ecef450ab0f6a219d619a7274976324d5e377f7dceba
+rust,parking_lot,0.12.5,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/parking_lot/0.12.5,93857453250e3077bd71ff98b6a65ea6621a19bb0f559a85248955ac12c45a1a
+rust,parking_lot_core,0.9.12,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/parking_lot_core/0.9.12,2621685985a2ebf1c516881c026032ac7deafcda1a2c9b7850dc81e3dfcb64c1
+rust,percent-encoding,2.3.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/percent-encoding/2.3.2,9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220
+rust,phf,0.14.0,MIT,windows-graph,obligations,https://crates.io/crates/phf/0.14.0,010378780309880b08997fae13be7834dba947d36393bd372f2b1556deb2a2f6
+rust,phf_codegen,0.14.0,MIT,windows-graph,obligations,https://crates.io/crates/phf_codegen/0.14.0,41b585a510fb76fdebead6897982ef2a03a21d8e6cbcca904999742a4afc6ffe
+rust,phf_generator,0.14.0,MIT,windows-graph,obligations,https://crates.io/crates/phf_generator/0.14.0,aeb62e0959d5a1bebc965f4d15d9e2b7cea002b6b0f5ba8cde6cc26738467100
+rust,phf_macros,0.14.0,MIT,windows-graph,obligations,https://crates.io/crates/phf_macros/0.14.0,5fa8d0ca26d424d27630da600c6624696e7dec8bf7b3b492b383c5dc49e5e085
+rust,phf_shared,0.14.0,MIT,windows-graph,obligations,https://crates.io/crates/phf_shared/0.14.0,c6fd9027e2d9319be6349febd1db4e8d02aa544921200c9b777720ac34a3aa89
+rust,pin-project-lite,0.2.19,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/pin-project-lite/0.2.19,f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe
+rust,pkg-config,0.3.34,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/pkg-config/0.3.34,f6b464fbc74e149a392436b17d523f769e057cb6877f6a5c4618bc6f11800548
+rust,plist,1.10.5,MIT,windows-graph,obligations,https://crates.io/crates/plist/1.10.5,cb7a42747bbcc4374e6922a15040dccacf720e4ce48a77e668f7116b9aa19a0a
+rust,png,0.18.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/png/0.18.1,60769b8b31b2a9f263dae2776c37b1b28ae246943cf719eb6946a1db05128a61
+rust,portable-atomic,1.15.0,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/portable-atomic/1.15.0,05c8b63e8d9609db387f0324918f81d68fe27748f084ef092fb35954d0539a85
+rust,portable-atomic-util,0.2.8,Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/portable-atomic-util/0.2.8,10ab3eb7f3becc3a1cbc4f2c6f20267996cfc1a6467a873763411b136a122715
+rust,potential_utf,0.1.6,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/potential_utf/0.1.6,d83eb9bc6d8e5cf568e7a1101d60ee05e81ed50ea106026f3d18deeb046d7661
+rust,powerfmt,0.2.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/powerfmt/0.2.1,4a6394b9e965e73d0a289ee54f589087e2c676aedf60885baf52c76b771e4958
+rust,precomputed-hash,0.1.1,MIT,windows-graph,obligations,https://crates.io/crates/precomputed-hash/0.1.1,925383efa346730478fb4838dbe9137d2a47675ad789c546d150a6e1dd4ab31c
+rust,proc-macro-crate,3.5.0,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/proc-macro-crate/3.5.0,e67ba7e9b2b56446f1d419b1d807906278ffa1a658a8a5d8a39dcb1f5a78614f
+rust,proc-macro2,1.0.107,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/proc-macro2/1.0.107,985e7ec9bb745e6ce6535b544d84d6cd6f7ad8bd711c398938ae983b91a766d9
+rust,quick-xml,0.42.0,MIT,windows-graph,obligations,https://crates.io/crates/quick-xml/0.42.0,41b1177fdf999d2321d3fb46ff47159d9c1fb9ad66a4879f8c50a0b504615e9b
+rust,quote,1.0.47,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/quote/1.0.47,1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001
+rust,r-efi,5.3.0,MIT OR Apache-2.0 OR LGPL-2.1-or-later,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/r-efi/5.3.0,69cdb34c158ceb288df11e18b4bd39de994f6657d83847bdffdbd7f346754b0f
+rust,r-efi,6.0.0,MIT OR Apache-2.0 OR LGPL-2.1-or-later,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/r-efi/6.0.0,f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf
+rust,raw-window-handle,0.6.2,MIT OR Apache-2.0 OR Zlib,windows-graph,obligations,https://crates.io/crates/raw-window-handle/0.6.2,20675572f6f24e9e76ef639bc5552774ed45f1c30e2951e1e99c59888861c539
+rust,redox_syscall,0.5.18,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/redox_syscall/0.5.18,ed2bf2547551a7053d6fdfafda3f938979645c44812fbfcda098faae3f1a362d
+rust,redox_users,0.5.3,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/redox_users/0.5.3,60dc65c0ff1a7ae1294b0c67b9f14baf70b644404010370171787bfac1038fc0
+rust,ref-cast,1.0.27,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/ref-cast/1.0.27,7e440fb4e4b4147295338efb76001ab9e4efc0e5839df2c47fc5ac2381d365c3
+rust,ref-cast-impl,1.0.27,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/ref-cast-impl/1.0.27,92ecd8964f8453721699a1ed72037b0db49ce2f5a5138486ee89bed6f67cdf3a
+rust,regex,1.13.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/regex/1.13.2,9807af0e638c12e753aa1b4e601791bf2a8f71274023c8bbeec12fc149950857
+rust,regex-automata,0.4.19,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/regex-automata/0.4.19,41d60ef07df457506a0a1a2073112eb4aae5733dbd2813c3da77d1b0fd441158
+rust,regex-syntax,0.8.12,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/regex-syntax/0.8.12,d902046e6a28a1e4c3cab97258a0ce11e994903f01c2d97a9447a0b3df85f4f6
+rust,reqwest,0.13.5,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/reqwest/0.13.5,16a1cfa75cc186dd73d5818e510e042e40927bccc9c236b061cea97e1eb08029
+rust,rustc-hash,2.1.3,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/rustc-hash/2.1.3,6b1e7f9a428571be2dc5bc0505c13fb6bf936822b894ec87abf8a08a4e51742d
+rust,rustc_version,0.4.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/rustc_version/0.4.1,cfcb3a22ef46e85b45de6ee7e79d063319ebb6594faafcf1c225ea92ab6e9b92
+rust,rustversion,1.0.23,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/rustversion/1.0.23,cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f
+rust,same-file,1.0.6,Unlicense/MIT,windows-graph,obligations,https://crates.io/crates/same-file/1.0.6,93fc1dc3aaa9bfed95e02e6eadabb4baf7e3078b0bd1b4d7b6b0b68378900502
+rust,schemars,0.8.22,MIT,windows-graph,obligations,https://crates.io/crates/schemars/0.8.22,3fbf2ae1b8bc8e02df939598064d22402220cd5bbcca1c76f7d6a310974d5615
+rust,schemars,0.9.0,MIT,windows-graph,obligations,https://crates.io/crates/schemars/0.9.0,4cd191f9397d57d581cddd31014772520aa448f65ef991055d7f61582c65165f
+rust,schemars,1.2.3,MIT,windows-graph,obligations,https://crates.io/crates/schemars/1.2.3,ab508826f74a77ca9d5aba6ff19b522583ee3eaf28a19384ff3d0e5835fadf6e
+rust,schemars_derive,0.8.22,MIT,windows-graph,obligations,https://crates.io/crates/schemars_derive/0.8.22,32e265784ad618884abaea0600a9adf15393368d840e0222d101a072f3f7534d
+rust,scopeguard,1.2.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/scopeguard/1.2.0,94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49
+rust,selectors,0.41.0,MPL-2.0,windows-graph,obligations,https://crates.io/crates/selectors/0.41.0,8322aebea94a6cc288ff884e8a49bdbceef60206c400c6c46d22e62fc4fd91a6
+rust,semver,1.0.28,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/semver/1.0.28,8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd
+rust,serde,1.0.229,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde/1.0.229,4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba
+rust,serde-untagged,0.1.9,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde-untagged/0.1.9,f9faf48a4a2d2693be24c6289dbe26552776eb7737074e6722891fadbe6c5058
+rust,serde_core,1.0.229,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde_core/1.0.229,67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48
+rust,serde_derive,1.0.229,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde_derive/1.0.229,e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348
+rust,serde_derive_internals,0.29.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde_derive_internals/0.29.1,18d26a20a969b9e3fdf2fc2d9f21eda6c40e2de84c9408bb5d3b05d499aae711
+rust,serde_json,1.0.157,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde_json/1.0.157,debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc
+rust,serde_repr,0.1.21,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde_repr/0.1.21,8d3b1629de253c70a0508c3899572da79ca359fdab27c7920ff00406df418906
+rust,serde_spanned,1.1.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde_spanned/1.1.3,9c187e0a369471c550af028cba56d4f4fa2a489ad28151ae95a4d340a2a8b782
+rust,serde_with,3.25.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde_with/3.25.0,56cb1ca7c93ae63d6439b5250f6b6b040f7e121f32e5dd2f5d523dd4149b3204
+rust,serde_with_macros,3.25.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serde_with_macros/3.25.0,cff15a7c864bbec77d9586ca6822bc7c369bdf19e9243134a62b0b51ce26b31f
+rust,serialize-to-javascript,0.1.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serialize-to-javascript/0.1.2,04f3666a07a197cdb77cdf306c32be9b7f598d7060d50cfd4d5aa04bfd92f6c5
+rust,serialize-to-javascript-impl,0.1.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/serialize-to-javascript-impl/0.1.2,772ee033c0916d670af7860b6e1ef7d658a4629a6d0b4c8c3e67f09b3765b75d
+rust,servo_arc,0.5.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/servo_arc/0.5.0,b4eceb519ec34d8290aaf6e46f435102f2bfa63f22b05a144fb16ab266d3b198
+rust,sha2,0.11.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/sha2/0.11.3,820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c
+rust,shlex,2.0.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/shlex/2.0.1,f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba
+rust,simd-adler32,0.3.10,MIT,windows-graph,obligations,https://crates.io/crates/simd-adler32/0.3.10,3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea
+rust,siphasher,1.0.4,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/siphasher/1.0.4,33f4fe9184a62d842c9ef383018f3306d8ba224fd9d836f56d7288308847c256
+rust,slab,0.4.12,MIT,windows-graph,obligations,https://crates.io/crates/slab/0.4.12,0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5
+rust,smallvec,1.16.6,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/smallvec/1.16.6,3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59
+rust,socket2,0.6.5,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/socket2/0.6.5,c3d1e2c7f27f8d4cb10542a02c49005dbd6e93095799d6f3be745fae9f8fedd4
+rust,softbuffer,0.4.8,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/softbuffer/0.4.8,aac18da81ebbf05109ab275b157c22a653bb3c12cf884450179942f81bcbf6c3
+rust,soup3,0.9.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/soup3/0.9.0,92d38b59ff6d302538efd337e15d04d61c5b909ec223c60ae4061d74605a962a
+rust,soup3-sys,0.9.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/soup3-sys/0.9.0,79d5d25225bb06f83b78ff8cc35973b56d45fcdd21af6ed6d2bbd67f5a6f9bea
+rust,stable_deref_trait,1.2.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/stable_deref_trait/1.2.1,6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596
+rust,static_vcruntime,3.0.0,MIT OR Apache-2.0 OR Zlib,windows-graph,obligations,https://crates.io/crates/static_vcruntime/3.0.0,ff7589a1859b09232522bb9edf076ca7fcf14ded96685d3fa629db73023ffbb7
+rust,string_cache,0.11.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/string_cache/0.11.0,ffa8a5dbe8b3f0bbe29d4c3225daafaeead63afdc1b65fc4c01a1384166038e6
+rust,string_cache_codegen,0.11.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/string_cache_codegen/0.11.2,928dcdf75e47626b3617a976ec205d9f057584c371c1f23b782129268d0e6edc
+rust,strsim,0.11.1,MIT,windows-graph,obligations,https://crates.io/crates/strsim/0.11.1,7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f
+rust,swift-rs,1.0.9,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/swift-rs/1.0.9,cefd87076fd385308ee4aff597256c902f1fbb4d031de1558efc12f8ffefadd9
+rust,syn,2.0.119,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/syn/2.0.119,872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297
+rust,syn,3.0.10,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/syn/3.0.10,4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79
+rust,sync_wrapper,1.0.2,Apache-2.0,windows-graph,obligations,https://crates.io/crates/sync_wrapper/1.0.2,0bf256ce5efdfa370213c1dabab5935a12e49f2c58d15e9eac2870d3b4f27263
+rust,synstructure,0.14.0,MIT,windows-graph,obligations,https://crates.io/crates/synstructure/0.14.0,901704edd0dfe137f1987838ee4f259e4e063c31371bdb423f7ae38ec6f77f02
+rust,system-deps,7.0.8,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/system-deps/7.0.8,396a35feb67335377e0251fcbc1092fc85c484bd4e3a7a54319399da127796e7
+rust,system-deps,9.0.1,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/system-deps/9.0.1,db551ad38aac61d5e0343e0eeeb0163be3115c4e23b6a025959570ee0c03c67d
+rust,tao,0.38.0,Apache-2.0,windows-graph,obligations,https://crates.io/crates/tao/0.38.0,018765afffb658648fbdfa825af8f117ceee0499296811802d8359663932e7b7
+rust,tao-macros,0.1.4,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/tao-macros/0.1.4,5f7eeb6d99155545da6150a1795945f16ac9c178deb2a5f2e74d776107bd5849
+rust,target-lexicon,0.13.5,Apache-2.0 WITH LLVM-exception,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/target-lexicon/0.13.5,adb6935a6f5c20170eeceb1a3835a49e12e19d792f6dd344ccc76a985ca5a6ca
+rust,tauri,2.13.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/tauri/2.13.0,ad570590a6620bd7a767910958cdc581308bef2ccae4a2b794f0347aa5169b75
+rust,tauri-build,2.8.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/tauri-build/2.8.0,97cc0781e9d66f684d7150507d5423fc05322312ddfd12f24c30e833cf183153
+rust,tauri-codegen,2.8.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/tauri-codegen/2.8.0,96c0e6d4ad77790f6da7ac445f1a8908211785e5324bb6a9662582f3ac127231
+rust,tauri-macros,2.8.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/tauri-macros/2.8.0,564854181dbca954a49e852140be2d810c4fc3e882538e8f530bb197bd69cfec
+rust,tauri-runtime,2.13.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/tauri-runtime/2.13.0,33ebc9c0fc7a10f26169edd4adcc8798030cd025b2621791fe7f7e0330105c68
+rust,tauri-runtime-wry,2.13.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/tauri-runtime-wry/2.13.0,34a8d0c102664aaec2d2bfc4e8c4375e253a4192f574bb4352517c152643c6a8
+rust,tauri-utils,2.11.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/tauri-utils/2.11.0,4b3bb2217a2c5632f25a375c305f5a1f9b3beaa7b0614a21e79f297b6b3cbc92
+rust,tauri-winres,0.3.7,MIT,windows-graph,obligations,https://crates.io/crates/tauri-winres/0.3.7,c52bb6904475a6ca662f15ef787f18ade61d5740a1ee12c45d3b748efdb6f796
+rust,tendril,0.5.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/tendril/0.5.1,5fed54709c5b3a53d09bb1c113ea4f5ceafd1e772ddcb0030a82e1d56c087b08
+rust,thiserror,1.0.69,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/thiserror/1.0.69,b6aaf5339b578ea85b50e080feb250a3e8ae8cfcdff9a461c9ec2904bc923f52
+rust,thiserror,2.0.21,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/thiserror/2.0.21,09e52cb86a36cede5cb101bf8908837b3e4c6e5e59fe7fd85c23fb56200d189e
+rust,thiserror-impl,1.0.69,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/thiserror-impl/1.0.69,4fee6c4efc90059e10f81e6d42c60a18f76588c3d74cb83a0b242a2b6c7504c1
+rust,thiserror-impl,2.0.21,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/thiserror-impl/2.0.21,fe5197923287db20a58125f0bc85c062f7f2c892de97b18c356f9efb14b28524
+rust,time,0.3.55,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/time/0.3.55,cdb87b95ec50ddfa440816d227a17b2ccbdda963a316a727fda0fc4334f7d134
+rust,time-core,0.1.9,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/time-core/0.1.9,9e1c906769ad99c88eaa54e728060edef082f8e358ff32030cb7c7d315e81109
+rust,time-macros,0.2.32,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/time-macros/0.2.32,7e689342a48d2ea927c87ea50cabf8594854bf940e9310208848d680d668ed85
+rust,tinystr,0.8.5,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/tinystr/0.8.5,abc840c238154d58f9e86b2792261edfde565a17696e1cda1a449de27979801a
+rust,tinyvec,1.13.3,Zlib OR Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/tinyvec/1.13.3,fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee
+rust,tokio,1.54.1,MIT,windows-graph,obligations,https://crates.io/crates/tokio/1.54.1,b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3
+rust,tokio-util,0.7.20,MIT,windows-graph,obligations,https://crates.io/crates/tokio-util/0.7.20,e464cf451ba96ebfc6f9b6542f17ee8b8956e33f1e40d9690624e59d7a7f8a4b
+rust,toml,1.2.3+spec-1.1.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/toml/1.2.3+spec-1.1.0,26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073
+rust,toml_datetime,1.1.3+spec-1.1.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/toml_datetime/1.1.3+spec-1.1.0,173f25c883cd2176a2d8212155638c0a60d484a9d84546d270866f40f56b6e49
+rust,toml_edit,0.25.21+spec-1.1.0,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/toml_edit/0.25.21+spec-1.1.0,88497dab46de5bf343ec66b05c251e48c6213f3e9170c70a70a823f7abe886a4
+rust,toml_parser,1.1.7+spec-1.1.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/toml_parser/1.1.7+spec-1.1.0,0bb28d6e049a9766c3bd91a8326e6179f5b132dec87906bb97018ef7a2f3431a
+rust,toml_writer,1.2.0+spec-1.1.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/toml_writer/1.2.0+spec-1.1.0,009dbb7700f11c55ef83aebbe4c0e9cf1f1ac0844bd8d6f00dc38f302026e13a
+rust,tower,0.5.3,MIT,windows-graph,obligations,https://crates.io/crates/tower/0.5.3,ebe5ef63511595f1344e2d5cfa636d973292adc0eec1f0ad45fae9f0851ab1d4
+rust,tower-http,0.6.11,MIT,windows-graph,obligations,https://crates.io/crates/tower-http/0.6.11,4cfcf7e2740e6fc6d4d688b4ef00650406bb94adf4731e43c096c3a19fe40840
+rust,tower-layer,0.3.3,MIT,windows-graph,obligations,https://crates.io/crates/tower-layer/0.3.3,121c2a6cda46980bb0fcd1647ffaf6cd3fc79a013de288782836f6df9c48780e
+rust,tower-service,0.3.3,MIT,windows-graph,obligations,https://crates.io/crates/tower-service/0.3.3,8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3
+rust,tracing,0.1.44,MIT,windows-graph,obligations,https://crates.io/crates/tracing/0.1.44,63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100
+rust,tracing-core,0.1.36,MIT,windows-graph,obligations,https://crates.io/crates/tracing-core/0.1.36,db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a
+rust,tray-icon,0.27.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/tray-icon/0.27.0,19886363e700addca09f3787a1394eda88a80c89b9305f96effb9ea5ce09146d
+rust,try-lock,0.2.5,MIT,windows-graph,obligations,https://crates.io/crates/try-lock/0.2.5,e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b
+rust,typeid,1.0.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/typeid/1.0.3,bc7d623258602320d5c55d1bc22793b57daff0ec7efc270ea7d55ce1d5f5471c
+rust,typenum,1.20.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/typenum/1.20.1,b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20
+rust,unicode-ident,1.0.27,(MIT OR Apache-2.0) AND Unicode-3.0,windows-graph,obligations,https://crates.io/crates/unicode-ident/1.0.27,a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563
+rust,unicode-segmentation,1.13.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/unicode-segmentation/1.13.3,c6f5d3c3b1bf09027a88a6bc961fc00497d651009560b5463668dc81b0fa87a8
+rust,url,2.5.9,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/url/2.5.9,f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a
+rust,urlpattern,0.6.0,MIT,windows-graph,obligations,https://crates.io/crates/urlpattern/0.6.0,df16f50ef4cc145211879a3867ba757076b25dfee812040dcb0658bd9ae7904b
+rust,utf8_iter,1.1.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/utf8_iter/1.1.0,af3bd9d3e571c26fcce9d033b87ea5ab061b8d2ffe9b7a5675d810d68f03edf0
+rust,utf_types,1.0.0,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/utf_types/1.0.0,3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6
+rust,uuid,1.29.3,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/uuid/1.29.3,3c14b15dffa2f4bd712103e857140aa04a4f2ff6e955c77d7eb8e53ee02a3b64
+rust,version-compare,0.2.1,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/version-compare/0.2.1,03c2856837ef78f57382f06b2b8563a2f512f7185d732608fd9176cb3b8edf0e
+rust,version_check,0.9.5,MIT/Apache-2.0,windows-graph,obligations,https://crates.io/crates/version_check/0.9.5,0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a
+rust,vswhom,0.1.0,MIT,windows-graph,obligations,https://crates.io/crates/vswhom/0.1.0,be979b7f07507105799e854203b470ff7c78a1639e330a58f183b5fea574608b
+rust,vswhom-sys,0.1.3,MIT,windows-graph,obligations,https://crates.io/crates/vswhom-sys/0.1.3,fb067e4cbd1ff067d1df46c9194b5de0e98efd2810bbc95c5d5e5f25a3231150
+rust,walkdir,2.5.1,Unlicense/MIT,windows-graph,obligations,https://crates.io/crates/walkdir/2.5.1,b42e295b7452c4604982280d8586001fcad9b8b201cac67bca9771e7a7475403
+rust,want,0.3.2,MIT,windows-graph,obligations,https://crates.io/crates/want/0.3.2,ec4cdd0dd910afe868b7ef477227d8d538b46b3075031afee8a9f2acb0a2ed0b
+rust,wasi,0.11.1+wasi-snapshot-preview1,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/wasi/0.11.1+wasi-snapshot-preview1,ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b
+rust,wasip2,1.0.4+wasi-0.2.12,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/wasip2/1.0.4+wasi-0.2.12,b67efb37e106e55ce722a510d6b5f9c17f083e5fc79afc2badeb12cc313d9487
+rust,wasm-bindgen,0.2.130,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/wasm-bindgen/0.2.130,a0181c14ddd6c7b8b0b0132a5f1ea2f32be0d893cd3ea97b6e3b28886b8a3d1c
+rust,wasm-bindgen-futures,0.4.80,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/wasm-bindgen-futures/0.4.80,5e14e0327cb5368ad60ccb22d04a9827a693c95a926d8d125e9fa39e0baec501
+rust,wasm-bindgen-macro,0.2.130,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/wasm-bindgen-macro/0.2.130,6e931a02a39abdbf66966fc35902b5ed58344750a70885bed4ebb3d8eaf28ed9
+rust,wasm-bindgen-macro-support,0.2.130,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/wasm-bindgen-macro-support/0.2.130,2ca4b54280e455bd831e33a6b8e734baf432fe63fbc35c42ac14ce67a043a53a
+rust,wasm-bindgen-shared,0.2.130,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/wasm-bindgen-shared/0.2.130,3b1f9c3798725016c6ee5f2f57869ec0831e8bbc0ab0310a86e787e97f41389e
+rust,wasm-streams,0.5.0,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/wasm-streams/0.5.0,9d1ec4f6517c9e11ae630e200b2b65d193279042e28edd4a2cda233e46670bbb
+rust,web-sys,0.3.107,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/web-sys/0.3.107,d7d179596ff5ec0f6de4db64d54011bde6289cc49603d3a6e4ce3f329207ab88
+rust,web-time,1.1.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/web-time/1.1.0,5a6580f308b1fad9207618087a65c04e7a10bc77e02c8e84e9b00dd4b12fa0bb
+rust,web_atoms,0.3.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/web_atoms/0.3.0,7572660c8890448ba236b7376f27e389c6a7e1c70195622faced601f855c0ada
+rust,webkit2gtk,3.1.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/webkit2gtk/3.1.0,96c626604de3cf25b809e97bdb771509428fbfa6f0b9ed45ef2e8eacedeee3c8
+rust,webkit2gtk-sys,3.1.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/webkit2gtk-sys/3.1.0,99707dd86d56ab2cc7a35b083220067d28f293194f349df3afc92427f230a95b
+rust,webview2-com,0.39.1,MIT,windows-graph,obligations,https://crates.io/crates/webview2-com/0.39.1,3f89fca7a704cee10dcb3654c1dbb8941d1783132f1917358af75bec37a7d7e6
+rust,webview2-com-macros,0.8.1,MIT,windows-graph,obligations,https://crates.io/crates/webview2-com-macros/0.8.1,67a921c1b6914c367b2b823cd4cde6f96beec77d30a939c8199bb377cf9b9b54
+rust,webview2-com-sys,0.39.1,MIT,windows-graph,obligations,https://crates.io/crates/webview2-com-sys/0.39.1,b3a07132775117d6065853d9d1178157b8c90e228de47129d6bce2c7edebedfb
+rust,winapi,0.3.9,MIT/Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/winapi/0.3.9,5c839a674fcd7a98952e593242ea400abe93992746761e38641405d28b00f419
+rust,winapi-i686-pc-windows-gnu,0.4.0,MIT/Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/winapi-i686-pc-windows-gnu/0.4.0,ac3b87c63620426dd9b991e5ce0329eff545bccbbb34f3be09ff6fb6ab51b7b6
+rust,winapi-util,0.1.11,Unlicense OR MIT,windows-graph,obligations,https://crates.io/crates/winapi-util/0.1.11,c2a7b1c03c876122aa43f3020e6c3c3ee5c05081c9a00739faf7503aeba10d22
+rust,winapi-x86_64-pc-windows-gnu,0.4.0,MIT/Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/winapi-x86_64-pc-windows-gnu/0.4.0,712e227841d057c1ee1cd2fb22fa7e5a5461ae8e48fa2ca79ec42cfc1931183f
+rust,window-vibrancy,0.8.1,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/window-vibrancy/0.8.1,111e51caca442cafd9bab396628ac4d814880eaea4e63dfd76a12e9f342b5580
+rust,windows,0.62.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows/0.62.2,527fadee13e0c05939a6a05d5bd6eec6cd2e3dbd648b9f8e447c6518133d8580
+rust,windows-collections,0.3.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-collections/0.3.2,23b2d95af1a8a14a3c7367e1ed4fc9c20e0a26e79551b1454d72583c97cc6610
+rust,windows-core,0.62.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-core/0.62.2,b8e83a14d34d0623b51dce9581199302a221863196a1dde71a7663a4c2be9deb
+rust,windows-future,0.3.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-future/0.3.2,e1d6f90251fe18a279739e78025bd6ddc52a7e22f921070ccdc67dde84c605cb
+rust,windows-implement,0.60.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-implement/0.60.2,053e2e040ab57b9dc951b72c264860db7eb3b0200ba345b4e4c3b14f67855ddf
+rust,windows-interface,0.59.3,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-interface/0.59.3,3f316c4a2570ba26bbec722032c4099d8c8bc095efccdc15688708623367e358
+rust,windows-link,0.2.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-link/0.2.1,f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5
+rust,windows-link,0.101.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-link/0.101.0,f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4
+rust,windows-numerics,0.3.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-numerics/0.3.1,6e2e40844ac143cdb44aead537bbf727de9b044e107a0f1220392177d15b0f26
+rust,windows-result,0.4.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-result/0.4.1,7781fa89eaf60850ac3d2da7af8e5242a5ea78d1a11c49bf2910bb5a73853eb5
+rust,windows-strings,0.5.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-strings/0.5.1,7837d08f69c77cf6b07689544538e017c1bfcf57e34b4c0ff58e6c2cd3b37091
+rust,windows-sys,0.45.0,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/windows-sys/0.45.0,75283be5efb2831d37ea142365f009c02ec203cd29a3ebecbc093d52315b66d0
+rust,windows-sys,0.61.2,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-sys/0.61.2,ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc
+rust,windows-sys,0.101.0,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-sys/0.101.0,eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c
+rust,windows-targets,0.42.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/windows-targets/0.42.2,8e5180c00cd44c9b1c88adb3693291f1cd93605ded80c250a75d472756b4d071
+rust,windows-threading,0.2.1,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-threading/0.2.1,3949bd5b99cafdf1c7ca86b43ca564028dfe27d66958f2470940f73d86d75b37
+rust,windows-version,0.1.7,MIT OR Apache-2.0,windows-graph,obligations,https://crates.io/crates/windows-version/0.1.7,e4060a1da109b9d0326b7262c8e12c84df67cc0dbc9e33cf49e01ccc2eb63631
+rust,windows_aarch64_gnullvm,0.42.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/windows_aarch64_gnullvm/0.42.2,597a5118570b68bc08d8d59125332c54f1ba9d9adeedeef5b99b02ba2b0698f8
+rust,windows_aarch64_msvc,0.42.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/windows_aarch64_msvc/0.42.2,e08e8864a60f06ef0d0ff4ba04124db8b0fb3be5776a5cd47641e942e58c4d43
+rust,windows_i686_gnu,0.42.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/windows_i686_gnu/0.42.2,c61d927d8da41da96a81f029489353e68739737d3beca43145c8afec9a31a84f
+rust,windows_i686_msvc,0.42.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/windows_i686_msvc/0.42.2,44d840b6ec649f480a41c8d80f9c65108b92d89345dd94027bfe06ac444d1060
+rust,windows_x86_64_gnu,0.42.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/windows_x86_64_gnu/0.42.2,8de912b8b8feb55c064867cf047dda097f92d51efad5b491dfb98f6bbb70cb36
+rust,windows_x86_64_gnullvm,0.42.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/windows_x86_64_gnullvm/0.42.2,26d41b46a36d453748aedef1486d5c7a85db22e56aff34643984ea85514e94a3
+rust,windows_x86_64_msvc,0.42.2,MIT OR Apache-2.0,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/windows_x86_64_msvc/0.42.2,9aec5da331524158c6d1a4ac0ab1541149c0b9505fde06423b02f5ef0106b9f0
+rust,winnow,1.0.5,MIT,windows-graph,obligations,https://crates.io/crates/winnow/1.0.5,8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef
+rust,winreg,0.56.0,MIT,windows-graph,obligations,https://crates.io/crates/winreg/0.56.0,7d6f32a0ff4a9f6f01231eb2059cc85479330739333e0e58cadf03b6af2cca10
+rust,wit-bindgen,0.57.1,Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/wit-bindgen/0.57.1,1ebf944e87a7c253233ad6766e082e3cd714b5d03812acc24c318f549614536e
+rust,writeable,0.6.4,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/writeable/0.6.4,3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc
+rust,wry,0.58.2,Apache-2.0 OR MIT,windows-graph,obligations,https://crates.io/crates/wry/0.58.2,a9fadb3ce0a4ec6f7acddf364af8bbf14f5a1e532e5d5eed3b8141cdd3b3a774
+rust,x11,2.21.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/x11/2.21.0,502da5464ccd04011667b11c435cb992822c2c0dbde1770c988480d312a0db2e
+rust,x11-dl,2.21.0,MIT,other-target-or-optional,excluded-other-target,https://crates.io/api/v1/crates/x11-dl/2.21.0,38735924fedd5314a6e548792904ed8c6de6636285cb9fec04d5b1db85c1516f
+rust,yoke,0.8.4,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/yoke/0.8.4,417ef3fcf6c300b7dbd25c85531a746931c02ad536f3cf4786ed1e88223340b3
+rust,yoke-derive,0.8.4,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/yoke-derive/0.8.4,ec8ebde2db3681e8c9980cc27822030e68752690ddfa9473e739aeb4dbde6d71
+rust,zerofrom,0.1.8,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/zerofrom/0.1.8,0ec05a11813ea801ff6d75110ad09cd0824ddba17dfe17128ea0d5f68e6c5272
+rust,zerofrom-derive,0.1.8,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/zerofrom-derive/0.1.8,f75b4683f6c7f45248d4d64056a24298c6281e0993356d7d1b4a1a962ef10d4a
+rust,zerotrie,0.2.5,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/zerotrie/0.2.5,4ea269c3bd32f0a32c321907a2ae912ba6f4649bb0fc764a15627e99a7095a3f
+rust,zerovec,0.11.9,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/zerovec/0.11.9,f58a2799cfe9a1670c7ea8edbd52ef8edb93cb37a7f83bf31ba9e35d9dae6a40
+rust,zerovec-derive,0.11.7,Unicode-3.0,windows-graph,obligations,https://crates.io/crates/zerovec-derive/0.11.7,c3743ddbf47738d929cd1ae2e199d40d0162979dfe31aef8ae646d2bf00bf97a
+rust,zlib-rs,0.6.9,Zlib,windows-graph,obligations,https://crates.io/crates/zlib-rs/0.6.9,aa76918995d776d9dd34d371030be228d021137449771493d56e29f77e4148ac
+rust,zmij,1.0.23,MIT,windows-graph,obligations,https://crates.io/crates/zmij/1.0.23,29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b
+python,annotated-doc,0.0.7,MIT,core,obligations,https://files.pythonhosted.org/packages/5e/b1/9530d6bee606979d54501adcc767d958a38929827f11a524b0d93429d2ad/annotated_doc-0.0.7-py3-none-any.whl,6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6
+python,annotated-types,0.7.0,MIT,core,obligations,https://files.pythonhosted.org/packages/78/b6/6307fbef88d9b5ee7421e68d78a9f162e0da4900bc5f5793f6d3d0e34fb8/annotated_types-0.7.0-py3-none-any.whl,1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53
+python,anyio,4.16.0,MIT,core,obligations,https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl,c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026
+python,click,8.3.1,BSD-3-Clause,core,obligations,https://files.pythonhosted.org/packages/98/78/01c019cdb5d6498122777c1a43056ebb3ebfeef2076d9d026bfe15583b2b/click-8.3.1-py3-none-any.whl,981153a64e25f12d547d3426c367a4857371575ee7ad18df2a6183ab0545b2a6
+python,colorama,0.4.6,BSD-3-Clause,core,obligations,https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl,4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6
+python,fastapi,0.168.4,MIT,core,obligations,https://files.pythonhosted.org/packages/39/36/29dcafbb49f78f9aa9b421c2f3594de4490cff8e69edeb464cdf4ce4b2ae/fastapi-0.168.4-py3-none-any.whl,93a769d406576581ac037d6f4b6a16f065b6a010f4749175a11a20506cafaf66
+python,h11,0.16.0,MIT,core,obligations,https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl,63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86
+python,idna,3.22,BSD-3-Clause,core,obligations,https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl,31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4
+python,opentelemetry-api,1.46.2,Apache-2.0,core,obligations,https://files.pythonhosted.org/packages/df/7a/5fb1f2575720f2eede57a24fa0b30a44b12e38d3ca1ca1268a4df2b6475b/opentelemetry_api-1.46.2-py3-none-any.whl,fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e
+python,psutil,7.2.1,BSD-3-Clause,core,obligations,https://files.pythonhosted.org/packages/34/68/d9317542e3f2b180c4306e3f45d3c922d7e86d8ce39f941bb9e2e9d8599e/psutil-7.2.1-cp37-abi3-win_amd64.whl,b1b0671619343aa71c20ff9767eced0483e4fc9e1f489d50923738caf6a03c17
+python,pydantic_core,2.41.5,MIT,core,obligations,https://files.pythonhosted.org/packages/86/45/00173a033c801cacf67c190fef088789394feaf88a98a7035b0e40d53dc9/pydantic_core-2.41.5-cp312-cp312-win_amd64.whl,1962293292865bca8e54702b08a4f26da73adc83dd1fcf26fbc875b35d81c815
+python,pydantic,2.12.5,MIT,core,obligations,https://files.pythonhosted.org/packages/5a/87/b70ad306ebb6f9b585f114d0ac2137d792b48be34d732d60e597c2f8465a/pydantic-2.12.5-py3-none-any.whl,e561593fccf61e8a20fc46dfc2dfe075b8be7d0188df33f221ad1f0139180f9d
+python,starlette,1.11.2,BSD-3-Clause,core,obligations,https://files.pythonhosted.org/packages/4f/c5/fe416a5a1e7666ad242bfe3fc875a3e0bc41636d0dbe55392ea6cabdda36/starlette-1.11.2-py3-none-any.whl,90b90d0111f9dee1411d613b4a57efb31e6cd8c3f506efddd5f7b15dd32e1aa1
+python,typing_extensions,4.16.0,PSF-2.0,core,obligations,https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl,481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8
+python,typing-inspection,0.4.2,MIT,core,obligations,https://files.pythonhosted.org/packages/dc/9b/47798a6c91d8bdb567fe2698fe81e0c6b7cb7ef4d13da4114b41d239f65d/typing_inspection-0.4.2-py3-none-any.whl,4ed1cacbdc298c220f1bd249ed5287caa16f34d44ef4e9c3d0cbad5b521545e7
+python,uvicorn,0.40.0,BSD-3-Clause,core,obligations,https://files.pythonhosted.org/packages/3d/d8/2083a1daa7439a66f3a48589a57d576aa117726762618f6bb09fe3798796/uvicorn-0.40.0-py3-none-any.whl,c6c8f55bc8bf13eb6fa9ff87ad62308bbbc33d0b67f84293151efe87e0d5f2ee
+python,websockets,16.0,BSD-3-Clause,core,obligations,https://files.pythonhosted.org/packages/c3/f0/f3a17365441ed1c27f850a80b2bc680a0fa9505d733fe152fdf5e98c1c0b/websockets-16.0-cp312-cp312-win_amd64.whl,5569417dc80977fc8c2d43a86f78e0a5a22fee17565d78621b6bb264a115d4ea
+python,altgraph,0.17.5,MIT,build,obligations,https://files.pythonhosted.org/packages/a9/ba/000a1996d4308bc65120167c21241a3b205464a2e0b58deda26ae8ac21d1/altgraph-0.17.5-py2.py3-none-any.whl,f3a22400bce1b0c701683820ac4f3b159cd301acab067c51c653e06961600597
+python,packaging,26.0,Apache-2.0 OR BSD-2-Clause,build,obligations,https://files.pythonhosted.org/packages/b7/b9/c538f279a4e237a006a2c98387d081e9eb060d203d8ed34467cc0f0b9b53/packaging-26.0-py3-none-any.whl,b36f1fef9334a5588b4166f8bcd26a14e521f2b55e6b9de3aaa80d3ff7a37529
+python,pefile,2024.8.26,MIT,build,obligations,https://files.pythonhosted.org/packages/54/16/12b82f791c7f50ddec566873d5bdd245baa1491bac11d15ffb98aecc8f8b/pefile-2024.8.26-py3-none-any.whl,76f8b485dcd3b1bb8166f1128d395fa3d87af26360c2358fb75b80019b957c6f
+python,pyinstaller-hooks-contrib,2026.0,Apache Software License,build,obligations,https://files.pythonhosted.org/packages/d5/b1/9da6ec3e88696018ee7bb9dc4a7310c2cfaebf32923a19598cd342767c10/pyinstaller_hooks_contrib-2026.0-py3-none-any.whl,0590db8edeba3e6c30c8474937021f5cd39c0602b4d10f74a064c73911efaca5
+python,pyinstaller,6.18.0,GPL-2.0-or-later with bootloader exception,build,obligations,https://files.pythonhosted.org/packages/fb/d5/48eef2002b6d3937ceac2717fe17e9ca3a43a4c9826bafee367dfc75ba85/pyinstaller-6.18.0-py3-none-win_amd64.whl,976fabd90ecfbda47571c87055ad73413ec615ff7dea35e12a4304174de78de9
+python,pywin32-ctypes,0.2.3,BSD-3-Clause,build,obligations,https://files.pythonhosted.org/packages/de/3d/8161f7711c017e01ac9f008dfddd9410dff3674334c233bde66e7ba65bbf/pywin32_ctypes-0.2.3-py3-none-any.whl,8a1513379d709975552d202d942d9837758905c8d01eb82b8bcc30918929e7b8
+python,setuptools,84.2.1,MIT,build,obligations,https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl,ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2

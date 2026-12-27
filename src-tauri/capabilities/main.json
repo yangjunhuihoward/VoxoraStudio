@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "Allow the main webview to read diagnostics, use project services and the scoped media picker, and protect its draft on close.",
+  "windows": ["main"],
+  "permissions": ["allow-backend-snapshot", "allow-project-operation", "allow-project-pick-media", "allow-project-waveform", "allow-project-protect-draft", "allow-export-action", "allow-recording-permission", "allow-recording-sources", "allow-recording-native", "allow-recording-controls", "allow-camera-preview"]
+}

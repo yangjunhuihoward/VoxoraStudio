@@ -1,0 +1,3 @@
+# First use
+
+Open Voxora Studio. Check AI Manager for installed models and capabilities before processing. Use Settings to select language, scale and device. In Media Studio choose Text, Audio or Video. Import a local file. Review the preview and use Save to export to a separate path. Use CC for embedded or matching subtitle tracks. Live Studio needs microphone and screen permission. Voice Profile references require the speaker's consent. All cloud operations require explicit consent and the user's own eligible account. Keep original paths available for session recovery. Unsaved work is local and is not a backup. Generated media and voices remain subject to their respective terms.

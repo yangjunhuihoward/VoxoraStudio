@@ -1,0 +1,3 @@
+# Windows x64 installation
+
+Internal unsigned evaluation build. Do not redistribute. Requires Windows 10 or 11 x64 with the Microsoft Edge WebView2 Evergreen Runtime and supported Microsoft Visual C++ x64 runtime already installed. Obtain prerequisites from Microsoft. Install FFmpeg and FFprobe separately from an authorized distribution and make them available on PATH before launching. Neither model weights nor API keys are supplied. Install only approved models under their own terms. Run the installer in an isolated Windows account. Do not install over an existing working copy. Uninstall through Windows Settings. Back up user data independently before upgrades.

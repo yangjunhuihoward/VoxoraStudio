@@ -1,0 +1,31 @@
+{
+  "name": "voxora-studio",
+  "version": "1.0.0-internal-hold",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test:bridge": "node --experimental-strip-types --test scripts/backend-client.test.mjs scripts/project-client.test.mjs scripts/workflow.test.mjs",
+    "tauri": "tauri",
+    "tauri:dev": "node scripts/desktop.mjs dev",
+    "tauri:build": "node scripts/desktop.mjs build"
+  },
+  "dependencies": {
+    "@fluentui/react-components": "^9.75.3",
+    "@fluentui/react-icons": "^2.0.347",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "wavesurfer.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}
